@@ -12,7 +12,7 @@ First and foremost, [RTFM!](https://github.com/ReactiveDrop/reactivedrop_transla
 * Go - to execute helpful scripts in utils folder
 * Valve KeyValue Files Support - for colored code in vdf-files
 
-Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it.
+Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it in conjunction with github.
 
 # Translation API
 [DeepL](https://www.deepl.com/) is a translation service which doesn't cost anything (as long as you aren't translating more than 500.000 characters per month).  
