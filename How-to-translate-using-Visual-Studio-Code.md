@@ -1,5 +1,7 @@
 # Working with Github
+First and foremost, [RTFM!](https://github.com/ReactiveDrop/reactivedrop_translations#readme)
 ## Forking
+![how to fork](https://i.imgur.com/ZOUBza6.png)
 
 ## Merging
 
