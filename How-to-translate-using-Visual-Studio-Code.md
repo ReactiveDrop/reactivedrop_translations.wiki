@@ -50,7 +50,7 @@ REMOVE COMMENT LINES
 REMOVE EMPTY LINES  
 `\n\n` - replace with - `\n`
 
-### MARK KEYS ONLY (for comparisions)
+### MARK KEYS ONLY (for comparisons)
 `^\s*"(.*?)"`
 
 ### CLEAR OUT TABS IN THE BEGINNING OF THE LINE
