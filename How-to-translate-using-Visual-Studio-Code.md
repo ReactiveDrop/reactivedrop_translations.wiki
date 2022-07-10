@@ -22,7 +22,7 @@ The DeepL-extension has its own settings including Api-Key, Formality of transla
 ![api key in settings](https://i.imgur.com/kN1euL9.png)
 
 # Search and Replace using Regular Expressions
-vscode includes native support for regular expressions, just open the find-bar (ctrl+f) and hit the rightmost icon in the search-box
+vscode includes native support for regular expressions, just open the find-bar (ctrl+f) and hit the rightmost icon in the search-box.  
 ![search-box](https://i.imgur.com/0zqkfGD.png)  
 Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d455-478a-afbe-b89e57df8569/Regular_Expressions_Cheat_Sheet.pdf) if you want to understand the syntax or want to create your own regex strings.
 ## General instructions
