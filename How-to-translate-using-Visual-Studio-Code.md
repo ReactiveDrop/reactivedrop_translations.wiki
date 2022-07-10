@@ -17,17 +17,17 @@ Visual Studio Code has an native UI/UX for git, but you still need to install th
 You just need an account and an API-Key, you'll find one [here](https://www.deepl.com/account/summary) after you created your account.  
 There are for sure other services like DeepL but I'll use this one as my example here.
 ## Auto-translate using DeepL
-The DeepL-extension has its own settings including Api-Key, Formality of translation and some more
+The DeepL-extension has its own settings including Api-Key, Formality of translation and some more.
 ## Configuring DeepL
 ![api key in settings](https://i.imgur.com/kN1euL9.png)
 
 # Search and Replace using Regular Expressions
-vscode includes native support for regular expressions, just open the find-bar (ctrl+f) and hit the rightmost icon in the search-box.  
+vscode includes native support for regular expressions, open the find-bar (ctrl+f) and hit the rightmost icon in the search-box.  
 ![search-box](https://i.imgur.com/16bWSxG.png)  
 Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d455-478a-afbe-b89e57df8569/Regular_Expressions_Cheat_Sheet.pdf) if you want to understand the syntax or want to create your own regex strings.
 ## General instructions
 1. Ctrl+Shift+L - Selects the found strings
-2. Press F1 to open Command Palette, there select 'DeepL: Translate', press Enter and voilà your selected text has been translated, ready for proofreading.
+2. Press F1 to open Command Palette, there, select 'DeepL: Translate' (select your preferred language once), press Enter and voilà your selected text has been translated, ready for proofreading.
 
 ## Useful examples
 GET GERMAN LINES  
