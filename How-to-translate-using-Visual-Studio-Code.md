@@ -38,7 +38,7 @@ GET GERMAN LINES
 `(?<=german": )(?<= )"(.*?)"(?=,)` - same with german only in its key  
 `(?<=german": )(?<=\s)"(.*?)"(?=,)` - slash s for any whitespace char  
 `(?<=german": ")(.*?)(?=",)` - same selection but without quotation marks  
-`(?<=".*")\S(.*?)(?=")` - lookbehind for a key in a string, filter out \S (non-witespace chars), lookahead > find end of value  
+`(?<=".*")\S(.*?)(?=")` - lookbehind for a key in a string, filter out \S (non-whitespace chars), lookahead > find end of value  
 `(?<!".*english.*")(?<=".*")\S(.*?)(?=")` - filter out lines with the english helper strings
 
 REMOVE ENGLISH LINES  
