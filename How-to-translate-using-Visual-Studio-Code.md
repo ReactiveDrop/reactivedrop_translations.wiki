@@ -4,7 +4,7 @@
 ## Merging
 
 # Visual Studio Code
-[vscode](https://code.visualstudio.com/) is an modern, open-source and free texteditor with tons of extensions, I use 3 of them for this translation project:
+[vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use 3 of them for this translation project:
 ![vscode extensions](https://i.imgur.com/rIiNq2L.png)
 * DeepL for Visual Studio Code - to work with the DeepL API inside vscode
 * Go - to execute helpful scripts in utils folder
