@@ -3,62 +3,68 @@ Over time I collected a list of words which I keep checking from time to time to
 Please don't hesitate to add some more if you find similar words :)
 
 # General
-- Swarm
-- Campaign
-- Mission
-- Marine
-- Officer
-- Special Weapons
-- Medic
-- Tech
-- Accuracy
-- Infested
-- Fast reload
-- Easy
-- Normal
-- Hard
-- Insane
-- Brutal
-- Onslaught
-- Friendly Fire
-- Hardcore Friendly Fire
-- Infection
-- Heroes of the Interstellar Armed Forces
-- Loadout
-- Team Kill
-- Dropship
-- Wire hack
-- Computer hack
+* Accuracy
+* Campaign
+* Computer hack
+* Dropship
+* Fast reload
+* Friendly Fire
+* Hardcore Friendly Fire
+* Heroes of the Interstellar Armed Forces
+* Infection
+* Infested
+* Loadout
+* Mission
+* Marine
+* Medic
+* Muon
+* Offhand item
+* Officer
+* Onslaught
+* Special Weapons
+* Swarm
+* Team Kill
+* Tech
+* Wire hack
+
+# Difficulties
+* Easy
+* Normal
+* Hard
+* Insane
+* Brutal
 
 # Aliens
-- Shieldbug
-- Swarm Eggs
-- Swarm Grubs
-- Antlion Guard
-- Antlion Guardian
-- Drone Jumper
-- Shaman
-- Summoner Drone
-- Alien Queen
-- Drone Jumper
-- Xenomite
-- Ranger
-- Mortarbug
-
+* Alien Queen
+* Antlion Guard
+* Antlion Guardian
+* Boomer
+* Drone
+* Drone Jumper
+* Harvester
+* Mortarbug
+* Ranger
+* Shaman
+* Shieldbug
+* Summoner Drone
+* Swarm Eggs
+* Swarm Grubs
+* Uberdrone
+* Xenomite
 
 # Weapons
-- Medical SMG
-- Medical Gun
-- Medical Amplifier Gun
-- Heal Beacon
-- Stun grenade
-- Freeze grenade
-- Sentry gun
-- Rail Rifle
-- Marksman Rifle
-- Grenade Launcher
-- Hornet Barrage
-- Laser Tripmines
-- Incendiary Mines
-- Combat Rifle
-- Offhand item
+* Combat Rifle
+* Electric Armor
+* Freeze grenade
+* Grenade Launcher
+* Hornet Barrage
+* Incendiary Mines
+* Laser Tripmines
+* Medical SMG
+* Medical Gun
+* Medical Amplifier Gun
+* Heal Beacon
+* Marksman Rifle
+* Rail Rifle
+* Stun grenade
+* Sentry gun
