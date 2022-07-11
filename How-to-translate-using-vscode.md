@@ -7,7 +7,14 @@ What you do is create a fork (your own copy) to which you will commit your chang
 ![how to fork](https://i.imgur.com/5iy5Msf.png)
 
 ## Merging
-When you are ready to push your changes to the [main repo](https://github.com/ReactiveDrop/reactivedrop_translations) you'll create a pull request (abbreviated 'PR') which will - if it's fine - be merged into the main repo by an admin.
+Your codebase can be ahead (you did something) or behind (they did something) the changes in the [main repo](https://github.com/ReactiveDrop/reactivedrop_translations).  
+
+If your fork is behind, fetch and merge.  
+If your fork is behind and ahead of the same time, do the same, fetch and merge (and hope for no conflicts).
+![fetch and merge](https://i.imgur.com/sKUxIGV.png)  
+
+If your fork is ahead, you can ask at the main repo for integration.  
+You'll do that through a pull request (abbreviated 'PR') which will - if it's fine - be merged into the main repo by an admin.
 ![how to create a pull request](https://i.imgur.com/d6S5QY5.png)
 
 # Visual Studio Code
