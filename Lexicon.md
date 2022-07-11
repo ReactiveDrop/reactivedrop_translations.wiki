@@ -2,52 +2,52 @@ Over time I collected a list of words which I keep checking from time to time to
 
 Please don't hesitate to add some more if you find similar words :)
 
-# General
-* Accuracy
-* Campaign
-* Computer hack
-* Dropship
-* Fast reload
-* Friendly Fire
-* Hardcore Friendly Fire
-* Heroes of the Interstellar Armed Forces
+# General:
+* Accuracy -> Zielgenauigkeit
+* Campaign -> Feldzug (Beende)
+* Computer hack -> Computer hack
+* Dropship -> Landungsschiff
+* Fast reload -> Rasches Nachladen
+* Friendly Fire -> Freundbeschuss
+* Hardcore Friendly Fire -> Hardcore-Freundbeschuss
+* Heroes of the Interstellar Armed Forces -> Helden der interstellaren Streitkräfte
 * HoIAF -> HoIAF
-* Infection
-* Infested
-* Loadout
-* Mission
-* Marine
-* Muon
-* Offhand item
-* Onslaught
-* Swarm
-* Team Kill
-* Wire hack
+* Infection -> Befallen
+* Infested -> Befallen
+* Loadout -> Ausrüstung
+* Marine -> Soldat
+* Muon -> Myon
+* Mission -> Einsatz
+* Offhand item -> Zusatzausrüstung
+* Onslaught -> Ansturm
+* Swarm -> Alien
+* Team Kill -> Team Kill
+* Wire hack -> Stromkreis hack
 
-# Aliens
-* Alien Queen
-* Antlion Guard
-* Antlion Guardian
-* Boomer
-* Drone
-* Drone Jumper
-* Harvester
-* Mortarbug
-* Ranger
-* Shaman
-* Shieldbug
-* Summoner Drone
-* Swarm Eggs
-* Swarm Grubs
-* Uberdrone
-* Xenomite
+# Aliens:
+* Alien Queen -> Alien Königin
+* Antlion Guard -> Wächterwanze
+* Antlion Guardian -> Hüterwanze
+* Boomer -> Boomer
+* Drone -> Drohne
+* Drone Jumper -> Träger-Drohne
+* Harvester -> Raffer
+* Mortarbug -> Mörserkäfer
+* Ranger -> Schütze
+* Shaman -> Schamane
+* Shieldbug -> Schildkäfer
+* Summoner Drone -> Beschwörer-Drohne
+* Swarm Eggs -> Parasiteneier
+* Swarm Grubs -> Larven
+* Uberdrone -> Überdrohne
+* Xenomite -> Xenomit
 
-# Difficulties
-* Easy
-* Normal
-* Hard
-* Insane
-* Brutal
+# Difficulties:
+* Easy -> Einfach
+* Normal -> Normal
+* Hard -> Schwer
+* Insane -> Wahnsinnig
+* Brutal -> Brutal
 
 # Equipment:
 * Electric Armor -> Elektroschock-Rüstung
@@ -63,13 +63,13 @@ Please don't hesitate to add some more if you find similar words :)
 * Special Weapons -> Waffenspezialist
 * Tech -> Techniker
 
-# Weapons
-* Combat Rifle
-* Grenade Launcher
-* Marksman Rifle
-* Medical SMG
-* Medical Gun
-* Medical Amplifier Gun
-* Heal Beacon
-* Rail Rifle
-* Sentry gun
+# Weapons:
+* Combat Rifle -> Kampfgewehr
+* Grenade Launcher -> Granatwerfer
+* Marksman Rifle -> Scharfschützengewehr
+* Medical SMG -> Sanitäter SMG
+* Medical Gun -> Mobile Heileinheit
+* Medical Amplifier Gun -> Mobile Amp-Heileinheit
+* Heal Beacon -> Heilkreis
+* Rail Rifle -> Schienengewehr
+* Sentry gun -> Gewehr-Wächter
