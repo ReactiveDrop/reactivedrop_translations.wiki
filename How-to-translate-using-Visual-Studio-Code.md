@@ -41,6 +41,11 @@ Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d4
 2. Press F1 to open Command Palette, there, select 'DeepL: Translate' (select your preferred language once), press Enter and voilà your selected text has been translated, ready for proofreading.
 
 ## Useful examples
+### Search for recently added strings after a sync by the main repo
+Press Ctrl+Shift+F to open the project-wide search  
+(probably filter on *.txt files to ignore vdf-files which do not follow the standard of intending new lines)  
+`^\t\t`
+
 ### Get german lines
 `(?<=german": ).*$` - finds with lookbehind 'german": ' then any character (.) in any repetition (*) then: end of line  
 `(?<= )"(.*?)"(?=,)` - match any "string" which is predecessed by a space and has an , ahead  
@@ -50,7 +55,7 @@ Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d4
 `(?<=".*")\S(.*?)(?=")` - lookbehind for a key in a string, filter out \S (non-whitespace chars), lookahead > find end of value  
 `(?<!".*english.*")(?<=".*")\S(.*?)(?=")` - filter out lines with the english helper strings
 
-### Remove english lines  
+### Remove english lines
 `\s*(?="\[english)(.*?)\n\s*` - replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
 
 ### Remove comments
@@ -62,7 +67,7 @@ Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d4
 ### Mark keys only (for comparisons)
 `^\s*"(.*?)"`
 
-### Clear out tabs in the beginning of the line (also, searching for newly added strings after a sync from the main repo)
+### Clear out tabs in the beginning of the line
 `^\t` - replace with nothing
 
 # Useful vscode extensions
