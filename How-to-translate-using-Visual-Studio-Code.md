@@ -39,7 +39,7 @@ Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d4
 ## General instructions
 1. Find your strings using the search-function and an regular expression
 2. Press Ctrl+Shift+L to (multi)select the found strings in your editor
-2. Press F1 to open Command Palette, there, select 'DeepL: Translate' (select your preferred language once), press Enter and voilà your selected text has been translated, ready for proofreading.
+2. Press F1 to open Command Palette, there, select 'DeepL: Translate' (select your preferred language once), press Enter and voilà, your selected text has been translated, ready for proofreading.
 
 ## Useful examples
 ### Search for recently added strings after a sync by the main repo
