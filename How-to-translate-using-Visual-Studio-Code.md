@@ -21,7 +21,7 @@ Merging your changes into the main repo is done by AS:RDs admins after you made 
 Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it in conjunction with github.
 
 # Translation API
-[DeepL](https://www.deepl.com/) is a translation service which doesn't cost anything (as long as you aren't translating more than 500.000 characters per month).  
+[DeepL](https://www.deepl.com/) is a translation service which doesn't cost anything (as long as you aren't translating > 500.000 characters per month).  
 
 It translates into the following languages:  
 Bulgarian, Chinese, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Indonesian, Italian, Japanese, Latvian, Lithuanian, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Turkish  
