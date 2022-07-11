@@ -48,8 +48,8 @@ Press Ctrl+Shift+F to open the project-wide search
 `^\t\t`
 
 ### Get german lines
-`(?<=german": ).*$` finds with lookbehind `german": ` then any character `.` in any repetition `*` and then end of line `$`
-`(?<= )"(.*?)"(?=,)` match any string which is predecessed by a space ` ` and has an Comma `,` ahead  
+`(?<=german": ).*$` finds with lookbehind `german": `, then any character `.` in any repetition `*` and then end of line `$`
+`(?<= )"(.*?)"(?=,)` match any string which is predecessed by a space ` `, and has an Comma `,` ahead  
 `(?<=german": )(?<= )"(.*?)"(?=,)` same with german only in its key  
 `(?<=german": )(?<=\s)"(.*?)"(?=,)` `\s` for any whitespace char  
 `(?<=german": ")(.*?)(?=",)` same selection but without quotation marks  
