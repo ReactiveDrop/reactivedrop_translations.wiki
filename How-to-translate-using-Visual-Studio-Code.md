@@ -2,7 +2,7 @@
 First and foremost, [RTFM!](https://github.com/ReactiveDrop/reactivedrop_translations#readme)
 
 ## Forking
-You cannot (and shouldn't for easier readability and merging) commit to the main repo.
+You cannot (and shouldn't for easier readability and merging) commit to the main repo.  
 What you do is create a fork (your own copy) to which you will commit your changes.  
 ![how to fork](https://i.imgur.com/5iy5Msf.png)  
 When you are ready to push your changes to the [main repo](https://github.com/ReactiveDrop/reactivedrop_translations) you'll create a pull request (abbreviated 'PR') which will - if it's fine - be merged into the main repo by an admin.
