@@ -11,28 +11,18 @@ Please don't hesitate to add some more if you find similar words :)
 * Friendly Fire
 * Hardcore Friendly Fire
 * Heroes of the Interstellar Armed Forces
+* HoIAF -> HoIAF
 * Infection
 * Infested
 * Loadout
 * Mission
 * Marine
-* Medic
 * Muon
 * Offhand item
-* Officer
 * Onslaught
-* Special Weapons
 * Swarm
 * Team Kill
-* Tech
 * Wire hack
-
-# Difficulties
-* Easy
-* Normal
-* Hard
-* Insane
-* Brutal
 
 # Aliens
 * Alien Queen
@@ -52,19 +42,34 @@ Please don't hesitate to add some more if you find similar words :)
 * Uberdrone
 * Xenomite
 
+# Difficulties
+* Easy
+* Normal
+* Hard
+* Insane
+* Brutal
+
+# Equipment:
+* Electric Armor -> Elektroschock-Rüstung
+* Freeze grenade -> Frost-Granate
+* Hornet Barrage -> Raketen-Sperrfeuer
+* Incendiary Mines -> Brandmine
+* Laser Tripmines -> Haftmine
+* Stun grenade -> Elektroschock-Granate
+
+# Marines:
+* Medic -> Sanitäter
+* Officer -> Offizier
+* Special Weapons -> Waffenspezialist
+* Tech -> Techniker
+
 # Weapons
 * Combat Rifle
-* Electric Armor
-* Freeze grenade
 * Grenade Launcher
-* Hornet Barrage
-* Incendiary Mines
-* Laser Tripmines
+* Marksman Rifle
 * Medical SMG
 * Medical Gun
 * Medical Amplifier Gun
 * Heal Beacon
-* Marksman Rifle
 * Rail Rifle
-* Stun grenade
 * Sentry gun
