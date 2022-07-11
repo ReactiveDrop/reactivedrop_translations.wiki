@@ -28,7 +28,7 @@ Bulgarian, Chinese, Czech, Danish, Dutch, English, Estonian, Finnish, French, Ge
 You just need an account and an API-Key, you'll find one [here](https://www.deepl.com/account/summary) after you created your account.  
 There are for sure other services like DeepL but I'll use this one as my example here.
 ## Auto-translate using DeepL
-The DeepL-extension has its own settings including Api-Key, Formality of translation and some more.
+The DeepL-extension has its own settings including Api-Key, formality of translation and some more.
 ## Configuring DeepL
 ![api key in settings](https://i.imgur.com/kN1euL9.png)
 
