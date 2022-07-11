@@ -68,7 +68,7 @@ Press Ctrl+Shift+F to open the project-wide search
 `^\s*"(.*?)"`
 
 ### Clear out tabs in the beginning of the line
-`^\t` - replace with nothing
+`^\t\t` - replace with nothing
 
 # Useful vscode extensions
 [DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)  
