@@ -48,28 +48,28 @@ Press Ctrl+Shift+F to open the project-wide search
 `^\t\t`
 
 ### Get german lines
-`(?<=german": ).*$` - finds with lookbehind 'german": ' then any character (.) in any repetition (*) then: end of line  
-`(?<= )"(.*?)"(?=,)` - match any "string" which is predecessed by a space and has an , ahead  
-`(?<=german": )(?<= )"(.*?)"(?=,)` - same with german only in its key  
-`(?<=german": )(?<=\s)"(.*?)"(?=,)` - slash s for any whitespace char  
-`(?<=german": ")(.*?)(?=",)` - same selection but without quotation marks  
-`(?<=".*")\S(.*?)(?=")` - lookbehind for a key in a string, filter out \S (non-whitespace chars), lookahead > find end of value  
-`(?<!".*english.*")(?<=".*")\S(.*?)(?=")` - filter out lines with the english helper strings
+`(?<=german": ).*$` finds with lookbehind `german": ` then any character `.` in any repetition `*` and then end of line `$`
+`(?<= )"(.*?)"(?=,)` match any string which is predecessed by a space ` ` and has an Comma `,` ahead  
+`(?<=german": )(?<= )"(.*?)"(?=,)` same with german only in its key  
+`(?<=german": )(?<=\s)"(.*?)"(?=,)` `\s` for any whitespace char  
+`(?<=german": ")(.*?)(?=",)` same selection but without quotation marks  
+`(?<=".*")\S(.*?)(?=")` lookbehind for a key in a string, filter out `\S` (non-whitespace chars), lookahead and find end of value `"`  
+`(?<!".*english.*")(?<=".*")\S(.*?)(?=")` filter out lines with the english helper strings
 
 ### Remove english lines
-`\s*(?="\[english)(.*?)\n\s*` - replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
+`\s*(?="\[english)(.*?)\n\s*` replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
 
 ### Remove comments
-`// .*\n` - replace with nothing
+`// .*\n` replace with nothing
 
 ### Remove empty lines
-`\n\n` - replace with - `\n`
+`\n\n` replace with - `\n`
 
 ### Mark keys only (for comparisons)
 `^\s*"(.*?)"`
 
 ### Clear out tabs in the beginning of the line
-`^\t\t` - replace with nothing
+`^\t\t` replace with nothing
 
 # Useful vscode extensions
 [DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)  
