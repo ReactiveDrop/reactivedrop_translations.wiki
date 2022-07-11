@@ -55,6 +55,7 @@ Please don't hesitate to add some more if you find similar words :)
 * Hornet Barrage -> Raketen-Sperrfeuer
 * Incendiary Mines -> Brandmine
 * Laser Tripmines -> Haftmine
+* Personal Heal Kit / Medkit -> Erste-Hilfe-Spritze
 * Stun grenade -> Elektroschock-Granate
 
 # Marines
@@ -64,6 +65,8 @@ Please don't hesitate to add some more if you find similar words :)
 * Tech -> Techniker
 
 # Weapons
+* Ammo Satchel -> Munitionskiste
+* Autogun -> Autogun
 * Combat Rifle -> Kampfgewehr
 * Grenade Launcher -> Granatwerfer
 * Marksman Rifle -> Scharfschützengewehr
@@ -72,6 +75,8 @@ Please don't hesitate to add some more if you find similar words :)
 * Medical Amplifier Gun -> Mobile Amp-Heileinheit
 * Heal Beacon -> Heilkreis
 * Rail Rifle -> Schienengewehr
-* Sentry gun -> Gewehr-Wächter
-
-
+* Sentry Gun -> Minigun-Wächter
+* Sentry Gun Case -> Minigun-Wächter Kiste
+* Incendiary Sentry Gun -> Brandgeschoss-Wächter
+* Cannon Sentry -> Granaten-Wächter
+* Freeze Sentry Gun -> Frost-Wächter
