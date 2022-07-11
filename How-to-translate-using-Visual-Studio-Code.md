@@ -1,9 +1,14 @@
 # Working with Github
 First and foremost, [RTFM!](https://github.com/ReactiveDrop/reactivedrop_translations#readme)
+
 ## Forking
+You cannot (and shouldn't for easier readability and merging) commit to the main repo.
+What you do is create a fork (your own copy) to which you will commit your changes.
+When you are ready to push your changes to the [main repo](https://github.com/ReactiveDrop/reactivedrop_translations) you'll create a pull request (abbreviated 'PR') which will, if it's fine be merged into the main repo by an admin.
 ![how to fork](https://i.imgur.com/ZOUBza6.png)
 
 ## Merging
+Merging your changes into the main repo is done by AS:RDs admins.
 
 # Visual Studio Code
 [vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use 3 of them for this translation project:
@@ -32,7 +37,7 @@ Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d4
 2. Press F1 to open Command Palette, there, select 'DeepL: Translate' (select your preferred language once), press Enter and voilà your selected text has been translated, ready for proofreading.
 
 ## Useful examples
-GET GERMAN LINES  
+### Get german lines
 `(?<=german": ).*$` - finds with lookbehind 'german": ' then any character (.) in any repetition (*) then: end of line  
 `(?<= )"(.*?)"(?=,)` - match any "string" which is predecessed by a space and has an , ahead  
 `(?<=german": )(?<= )"(.*?)"(?=,)` - same with german only in its key  
@@ -41,19 +46,19 @@ GET GERMAN LINES
 `(?<=".*")\S(.*?)(?=")` - lookbehind for a key in a string, filter out \S (non-whitespace chars), lookahead > find end of value  
 `(?<!".*english.*")(?<=".*")\S(.*?)(?=")` - filter out lines with the english helper strings
 
-REMOVE ENGLISH LINES  
+### Remove english lines  
 `\s*(?="\[english)(.*?)\n\s*` - replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
 
-REMOVE COMMENT LINES  
+### Remove comments
 `// .*\n` - replace with nothing
 
-REMOVE EMPTY LINES  
+### Remove empty lines
 `\n\n` - replace with - `\n`
 
-### MARK KEYS ONLY (for comparisons)
+### Mark keys only (for comparisons)
 `^\s*"(.*?)"`
 
-### CLEAR OUT TABS IN THE BEGINNING OF THE LINE
+### Clear out tabs in the beginning of the line (also, searching for newly added strings after a sync from the main repo)
 `^\t` - replace with nothing
 
 # Useful vscode extensions
