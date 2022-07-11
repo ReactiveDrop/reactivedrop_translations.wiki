@@ -2,7 +2,7 @@ Over time I collected a list of words which I keep checking from time to time to
 
 Please don't hesitate to add some more if you find similar words :)
 
-# General:
+# General
 * Accuracy -> Zielgenauigkeit
 * Campaign -> Feldzug (Beende)
 * Computer hack -> Computer hack
@@ -24,7 +24,7 @@ Please don't hesitate to add some more if you find similar words :)
 * Team Kill -> Team Kill
 * Wire hack -> Stromkreis hack
 
-# Aliens:
+# Aliens
 * Alien Queen -> Alien Königin
 * Antlion Guard -> Wächterwanze
 * Antlion Guardian -> Hüterwanze
@@ -42,14 +42,14 @@ Please don't hesitate to add some more if you find similar words :)
 * Uberdrone -> Überdrohne
 * Xenomite -> Xenomit
 
-# Difficulties:
+# Difficulties
 * Easy -> Einfach
 * Normal -> Normal
 * Hard -> Schwer
 * Insane -> Wahnsinnig
 * Brutal -> Brutal
 
-# Equipment:
+# Equipment
 * Electric Armor -> Elektroschock-Rüstung
 * Freeze grenade -> Frost-Granate
 * Hornet Barrage -> Raketen-Sperrfeuer
@@ -57,13 +57,13 @@ Please don't hesitate to add some more if you find similar words :)
 * Laser Tripmines -> Haftmine
 * Stun grenade -> Elektroschock-Granate
 
-# Marines:
+# Marines
 * Medic -> Sanitäter
 * Officer -> Offizier
 * Special Weapons -> Waffenspezialist
 * Tech -> Techniker
 
-# Weapons:
+# Weapons
 * Combat Rifle -> Kampfgewehr
 * Grenade Launcher -> Granatwerfer
 * Marksman Rifle -> Scharfschützengewehr
@@ -73,3 +73,5 @@ Please don't hesitate to add some more if you find similar words :)
 * Heal Beacon -> Heilkreis
 * Rail Rifle -> Schienengewehr
 * Sentry gun -> Gewehr-Wächter
+
+
