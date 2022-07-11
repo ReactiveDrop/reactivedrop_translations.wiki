@@ -8,7 +8,7 @@ What you do is create a fork (your own copy) to which you will commit your chang
 When you are ready to push your changes to the [main repo](https://github.com/ReactiveDrop/reactivedrop_translations) you'll create a pull request (abbreviated 'PR') which will - if it's fine - be merged into the main repo by an admin.
 
 ## Merging
-Merging your changes into the main repo is done by AS:RDs admins after you made a Pull request (from your repos main page).  
+Merging your changes into the main repo is done by AS:RDs admins after you made a PR.  
 ![how to create a pull request](https://i.imgur.com/NduJDIT.png)
 
 # Visual Studio Code
