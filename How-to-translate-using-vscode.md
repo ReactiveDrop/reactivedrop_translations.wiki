@@ -1,3 +1,12 @@
+# Visual Studio Code
+[vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use 3 of them for this translation project:
+![vscode extensions](https://i.imgur.com/rIiNq2L.png)
+* DeepL for Visual Studio Code - to work with the DeepL API inside vscode
+* Go - to execute helpful scripts in utils folder
+* Valve KeyValue Files Support - for colored code in vdf-files
+
+Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it in conjunction with github.
+
 # Working with Github
 First and foremost, [RTFM!](https://github.com/ReactiveDrop/reactivedrop_translations#readme)
 
@@ -17,14 +26,11 @@ If your fork is ahead, you can ask at the main repo for integration.
 You'll do that through a pull request (abbreviated 'PR') which will - if it's fine - be merged into the main repo by an admin.
 ![how to create a pull request](https://i.imgur.com/d6S5QY5.png)
 
-# Visual Studio Code
-[vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use 3 of them for this translation project:
-![vscode extensions](https://i.imgur.com/rIiNq2L.png)
-* DeepL for Visual Studio Code - to work with the DeepL API inside vscode
-* Go - to execute helpful scripts in utils folder
-* Valve KeyValue Files Support - for colored code in vdf-files
+## Continous integration
+CI are automatically executed checks on your freshly added stuff to ensure less mistakes possible.
 
-Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it in conjunction with github.
+### When ci-checks fail
+Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* keys, the achievement-entries are not in sync between 563560_loc_german.vdf and reactivedrop_german.txt files. Solution: open up utils\achivements.go and hit F5 to sync between these 2 files.
 
 # Translation API
 [DeepL](https://www.deepl.com/) is a translation service which doesn't cost anything (as long as you aren't translating > 500.000 characters per month).  
