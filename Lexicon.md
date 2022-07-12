@@ -12,7 +12,6 @@ Please don't hesitate to add some more if you find similar words :)
 * Hardcore Friendly Fire -> Hardcore-Freundbeschuss
 * Heroes of the Interstellar Armed Forces -> Helden der interstellaren Streitkräfte
 * HoIAF -> HoIAF
-* Infection -> Befallen
 * Infested -> Befallen
 * Loadout -> Ausrüstung
 * Marine -> Soldat
