@@ -84,6 +84,9 @@ Press Ctrl+Shift+F to open the project-wide search
 ### Clear out tabs in the beginning of the line
 `^\t\t` replace with nothing
 
+### Search for incorrect line endings
+`^\s(?!////)(?!GAME).*(?<!(\{|\}))(?<!")$`
+
 # Useful vscode extensions
 [DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)  
 [Sync Scroll](https://marketplace.visualstudio.com/items?itemName=dqisme.sync-scroll)  
