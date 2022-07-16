@@ -27,7 +27,7 @@ You'll do that through a pull request (abbreviated 'PR') which will - if it's fi
 ![how to create a pull request](https://i.imgur.com/d6S5QY5.png)
 
 ## Continous integration
-CI are automatically executed checks on your freshly added stuff to ensure less mistakes possible.
+CI are automatically executed checks on your freshly added stuff to ensure least mistakes possible.
 
 ### When ci-checks fail
 Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* keys, the achievement-entries are not in sync between 563560_loc_german.vdf and reactivedrop_german.txt files. Solution: open up utils\achivements.go and hit F5 to sync between these 2 files.
