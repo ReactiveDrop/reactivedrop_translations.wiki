@@ -56,7 +56,7 @@ Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d4
 
 ## Useful examples
 ### Search for recently added strings after a sync by the main repo
-Press Ctrl+Shift+F to open the project-wide search  
+Press Ctrl+Shift+F to open the project-wide search and enable regex again
 (probably filter on *.txt files to ignore vdf-files which do not follow the standard of intending new lines)  
 `^\t\t`
 
