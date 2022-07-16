@@ -85,7 +85,7 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 `^\t\t` replace with nothing
 
 ### Search for incorrect line endings
-`^\s(?!////)(?!GAME).*(?<!(\{|\}))(?<!")$`
+`^\s(?!\/\/)(?!GAME).*(?<!(\{|\}))(?<!")$`
 
 # Useful vscode extensions
 [DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)  
