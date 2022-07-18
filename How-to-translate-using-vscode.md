@@ -30,7 +30,7 @@ You'll do that through a pull request (abbreviated 'PR') which will - if it's fi
 CI are automatically executed checks on your freshly added stuff to ensure least mistakes possible.
 
 ### When ci-checks fail
-Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* keys, the achievement-entries are not in sync between 563560_loc_german.vdf and reactivedrop_german.txt files. Solution: open up utils\achivements.go and hit F5 to sync between these 2 files.
+Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* keys, the achievement-entries are not in sync between 563560_loc_german.vdf and reactivedrop_german.txt files. Solution: open up the utils folder and execute the translation-sync-tool to sync between these 2 files.
 
 # Translation API
 [DeepL](https://www.deepl.com/) is a translation service which doesn't cost anything (as long as you aren't translating > 500.000 characters per month).  
