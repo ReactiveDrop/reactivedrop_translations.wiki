@@ -81,9 +81,6 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 ### Mark keys only (for comparisons)
 `^\s*"(.*?)"`
 
-### Clear out tabs in the beginning of the line
-`^\t\t` replace with nothing
-
 ### Search for incorrect line endings
 `^\s(?!\/\/)(?!GAME).*(?<!(\{|\}))(?<!")$`
 
