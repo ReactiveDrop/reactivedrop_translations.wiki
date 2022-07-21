@@ -32,6 +32,7 @@ Please don't hesitate to add some more if you find similar words :)
 * Drone Jumper -> Träger-Drohne
 * Harvester -> Raffer
 * Mortarbug -> Mörserkäfer
+* Parasite -> Parasit
 * Ranger -> Schütze
 * Shaman -> Schamane
 * Shieldbug -> Schildkäfer
