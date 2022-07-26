@@ -4,7 +4,8 @@ Here you'll find information specific to the work on the translation of the game
 
 # For translators
 * [How to translate using vscode](https://github.com/ReactiveDrop/reactivedrop_translations/wiki/How-to-translate-using-vscode)
-* [Lexicon](https://github.com/ReactiveDrop/reactivedrop_translations/wiki/Lexicon) (for consistency)
+* [Inventory Service Tags explanation](https://github.com/ReactiveDrop/reactivedrop_translations/wiki/Inventory-Service-Tags-explanation)
+* [Lexicon](https://github.com/ReactiveDrop/reactivedrop_translations/wiki/Lexicon)
 
 # For Steamworks admins
 * [Integrating changes into the game](https://github.com/ReactiveDrop/reactivedrop_translations/wiki/Integrating-changes-into-the-game)
