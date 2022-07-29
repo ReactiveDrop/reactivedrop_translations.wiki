@@ -76,6 +76,7 @@ Please don't hesitate to add some more if you find similar words :)
 
 |     English     |      German      |
 |-----------------|------------------|
+| Marine          |                  |
 | Medic           | Sanitäter        |
 | Officer         | Offizier         |
 | Special Weapons | Waffenspezialist |
