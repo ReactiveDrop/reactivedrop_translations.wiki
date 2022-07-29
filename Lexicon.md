@@ -9,7 +9,7 @@ Please don't hesitate to add some more if you find similar words :)
 |                 English                 |                 German                 |
 |-----------------------------------------|----------------------------------------|
 | Accuracy                                | Zielgenauigkeit                        |
-| Campaign                                | Feldzug (Beende)                       |
+| Campaign                                | Feldzug                                |
 | Computer hack                           | Computer hack                          |
 | Dropship                                | Landungsschiff                         |
 | Fast reload                             | Rasches Nachladen                      |
@@ -19,7 +19,6 @@ Please don't hesitate to add some more if you find similar words :)
 | HoIAF                                   | HoIAF                                  |
 | Infested                                | Befallen                               |
 | Loadout                                 | Ausrüstung                             |
-| Marine                                  | Soldat                                 |
 | Muon                                    | Myon                                   |
 | Mission                                 | Einsatz                                |
 | Offhand item                            | Zusatzausrüstung                       |
@@ -76,7 +75,7 @@ Please don't hesitate to add some more if you find similar words :)
 
 |     English     |      German      |
 |-----------------|------------------|
-| Marine          |                  |
+| Marine          | Soldat           |
 | Medic           | Sanitäter        |
 | Officer         | Offizier         |
 | Special Weapons | Waffenspezialist |
