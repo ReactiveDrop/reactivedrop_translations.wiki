@@ -24,6 +24,7 @@ If your fork is behind and ahead at the same time, do the same, fetch and merge 
 
 If your fork is ahead, you can ask at the main repo for integration.  
 You'll do that through a pull request (abbreviated 'PR') which will - if it's fine - be merged into the main repo by an admin.
+As long as your PR isn't merged by an admin you can still make commits and they will be automatically included in your current open PR, which means you do not have to close a PR just because there is something missing.
 ![how to create a pull request](https://i.imgur.com/d6S5QY5.png)
 
 ## Continous integration
