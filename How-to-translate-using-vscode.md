@@ -69,7 +69,8 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 `(?<=german": )(?<=\s)"(.*?)"(?=,)` `\s` for any whitespace char  
 `(?<=german": ")(.*?)(?=",)` same selection but without quotation marks  
 `(?<=".*")\S(.*?)(?=")` lookbehind for a key in a string, filter out `\S` (non-whitespace chars), lookahead and find end of value `"`  
-`(?<!".*english.*")(?<=".*")\S(.*?)(?=")` filter out lines with the english helper strings
+`(?<!".*english.*")(?<=".*")\S(.*?)(?=")` filter out lines with the english helper strings  
+`^"(?!\[english).*clip` search for the word 'clip' in all non-english strings
 
 ### Remove english lines
 `\s*(?="\[english)(.*?)\n\s*` replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
