@@ -8,7 +8,7 @@ The first four rarities are straightforward:
 
 - Common is easy to get.
 - Uncommon takes some effort.
-- Rare is very difficult to get (like winning a months-long contest).
+- Rare is very difficult to get (like winning a month-long contest).
 - Legendary is for things that go beyond playing the game like creating art.
 
 The remaining rarities are special:
