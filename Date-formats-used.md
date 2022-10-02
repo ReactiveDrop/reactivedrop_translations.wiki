@@ -1,28 +1,50 @@
-Languages starting with an `_` kept the original english format.  
-`|` means there is more than one format used.
+# Languages using the original American English format
 
-* brazilian: 20/12/52, DD/MM/YY
-* _czech: 12/20/52, MM/DD/YY
-* _danish: 12/20/52, MM/DD/YY
-* dutch: 20-12-52, DD-MM-YY
-* english: 12/20/52, MM/DD/YY
-* _finnish: 12/20/52, MM/DD/YY
-* french: 20/12/52, DD/MM/YY
-* _german: 12/20/52, MM/DD/YY
-* _hungarian: 12/20/52, MM/DD/YY
-* italian: 20/12/52, DD/MM/YY
-* japanese: 12/20/52, MM/DD/YY | 52年12月20日, YYMMDD
-* korean: 52년 12월 20일, YY MM DD
-* norwegian: 20.12.52, DD.MM.YY
-* polish: 20.12.52, DD.MM.YY
-* portugese: 20/12/52, DD/MM/YY
-* _romanian: 12/20/52, MM/DD/YY
-* _russian: 12/20/52, MM/DD/YY
-* schinese: 12/20/52, MM/DD/YY | 52年12月20号, YYMMDD
-* spanish: 20/12/52, DD/MM/YY
-* swedish: 52-12-20, YY-MM-DD
-* tchinese: 52年12月20號, YYMMDD
-* _thai: 12/20/52, MM/DD/YY
-* _turkish: 12/20/52, MM/DD/YY
-* ukrainian: 20.12.52, DD.MM.YY
-* _vietnamese: 12/20/52, MM/DD/YY
+This format is 12/20/52 - day/month/year, with two digits for each.
+
+- czech\*
+- danish\*
+- english
+- finnish\*
+- german
+- hungarian\*
+- romanian\*
+- russian
+- thai\*
+- turkish\*
+- vietnamese
+
+# Languages using an East Asian format
+
+These languages are in year-month-day order and use characters after each number to denote what it refers to.
+
+- japanese: 52年12月20日
+- koreana: 52년 12월 20일
+- schinese: 52年12月20号
+- tchinese: 52年12月20號
+
+# Other Languages
+
+**20/12/52** (day/month/year)
+
+- brazilian
+- french
+- italian
+- portuguese
+- spanish
+
+**20-12-52** (day-month-year)
+
+- dutch\*
+
+**20.12.52** (day.month.year)
+
+- norwegian\*
+- polish\*
+- ukrainian
+
+**52-12-20** (year-month-day)
+
+- swedish\*
+
+\*These languages have not been substantially updated since the start of the Reactive Drop translation project.
