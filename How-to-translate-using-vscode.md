@@ -8,8 +8,6 @@
 Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it in conjunction with github.
 
 # Working with Github
-First and foremost, [RTFM!](https://github.com/ReactiveDrop/reactivedrop_translations#readme)
-
 ## Forking
 You cannot (and shouldn't for easier readability and merging) commit to the main repo.  
 What you do is create a fork (your own copy) to which you will commit your changes to.  
