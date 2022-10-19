@@ -71,13 +71,13 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 `^"(?!\[english).*clip` search for the word 'clip' in all non-english strings
 
 ### Remove english lines
-`\s*(?="\[english)(.*?)\n\s*` replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
+`\s*(?="\[english)(.*?)\n\s*` replace with `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
 
 ### Remove comments
 `// .*\n` replace with nothing
 
 ### Remove empty lines
-`\n\n` replace with - `\n`
+`\n\n` replace with `\n`
 
 ### Mark keys only (for comparisons)
 `^\s*"(.*?)"`
