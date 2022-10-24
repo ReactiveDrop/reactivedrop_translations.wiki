@@ -52,7 +52,7 @@ These languages are in year-month-day order and use characters after each number
 # Used time ranges
 
 Different campaigns background shows the following time ranges in the stories.  
-In this case, all data is formatted in YYYY-MM-DD
+In this case, all dates are formatted in YYYY-MM-DD
 
 ## 3rdmappda
 
