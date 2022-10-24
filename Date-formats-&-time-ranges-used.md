@@ -49,9 +49,9 @@ These languages are in year-month-day order and use characters after each number
 
 \*These languages have not been substantially updated since the start of the Reactive Drop translation project.
 
-# Used timeranges
+# Used time ranges
 
-Different campaigns background shows the following timeranges in the stories.
+Different campaigns background shows the following timeranges in the stories.  
 In this case, all data is formatted in YYYY-MM-DD
 
 ## 3rdmappda
