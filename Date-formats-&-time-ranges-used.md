@@ -58,6 +58,8 @@ Campaigns sorted by their newest used mail-dates:
 * **2233**: Accident 32
 * **2243**: Nam Humanum
 * **2252**: Jacob's Rest
+* **2253**: Lana's Escape
+* **2253**: Tears For Tarnor
 * **2254**: Tilarus
 * **2257**: Research 7
 * **2260**: Paranoia
@@ -188,6 +190,24 @@ Campaigns sorted by their newest used mail-dates:
 |||2257-06-10
 |||2257-09-10
 |||2257-09-17
+
+## Lana's Escape
+
+|filename|timespan|dates
+|-|-|-
+|rd-lan|2253|2253-02-29
+
+## Tears For Tarnor
+
+|filename|timespan|dates
+|-|-|-
+|rd-benson|2253|2253-10-23
+|||2253-10-24
+|rd-cave|2257-09-17
+|rd-smithson|2257|2257-02-10
+|||2257-09-10
+|rd-spaceport|2257|2257-04-10
+|2257-06-10
 
 ## Paranoia
 
