@@ -14,6 +14,8 @@ This format is 12/20/52 - day/month/year, with two digits for each.
 - turkish\*
 - vietnamese
 
+*These languages have not been substantially updated since the start of the Reactive Drop translation project.
+
 # Languages using an East Asian format
 
 These languages are in year-month-day order and use characters after each number to denote what it refers to.
