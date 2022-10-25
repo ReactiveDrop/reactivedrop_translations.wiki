@@ -23,7 +23,7 @@ These languages are in year-month-day order and use characters after each number
 - schinese: 52年12月20号
 - tchinese: 52年12月20號
 
-# Other Languages
+# Other languages
 
 **20/12/52** (day/month/year)
 
