@@ -54,7 +54,8 @@ These languages are in year-month-day order and use characters after each number
 Different campaigns background shows the following time ranges in the stories.  
 In this case, all data is formatted in YYYY-MM-DD
 
-Campaigns sorted by their newest used mail dates:
+## Campaigns sorted by their newest used mail dates
+Overall timespan: 30 years
 * **2233**: Accident 32
 * **2243**: Nam Humanum
 * **2252**: Jacob's Rest
