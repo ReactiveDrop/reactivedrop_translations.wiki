@@ -59,14 +59,15 @@ Overall timespan: 30 years
 * **2233**: Accident 32
 * **2243**: Nam Humanum
 * **2252**: Jacob's Rest
+* **2252**: Research 7
 * **2253**: Lana's Escape
-* **2253**: Tears For Tarnor
 * **2254**: Tilarus
-* **2257**: Research 7
+* **2257**: Tears For Tarnor
 * **2260**: Paranoia
 * **2263**: BioGen Corporation
 
 ## Jacob's Rest
+Overall timespan: 12 days (exception: one old spam mail)
 
 |filename|timespan|dates
 |-|-|-
@@ -101,6 +102,7 @@ Overall timespan: 30 years
 |tutorialmail|2252|2252-12-18
 
 ## Accident 32
+Overall timespan: ~2 years (exception: easter egg mail)
 
 |filename|timespan|dates
 |-|-|-
@@ -126,6 +128,7 @@ Overall timespan: 30 years
 ||||2233-01-03
 
 ## Nam Humanum
+Overall timespan: >3 years
 
 |filename|timespan|dates
 |-|-|-
@@ -158,6 +161,7 @@ Overall timespan: 30 years
 |||2243-04-02
 
 ## Tilarus
+Overall timespan: ~9 years
 
 |filename|timespan|dates
 |-|-|-
@@ -174,49 +178,46 @@ Overall timespan: 30 years
 |||2254-02-03
 
 ## Research 7
+Overall timespan: 13 days
 
 |filename|timespan|dates
 |-|-|-
-|rd_res|2252-2257|2252-12-13
+|rd_res|2252|2252-12-13
 |||2252-12-22
 |||2252-12-24
 |||2252-12-26
 |||2252-12-27
 |||2252-12-30
-|||2253-02-29
-|||2253-10-23
-|||2253-10-24
-|||2257-02-10
-|||2257-04-10
-|||2257-06-10
-|||2257-09-10
-|||2257-09-17
 
 ## Lana's Escape
+Overall timespan: 1 day
 
 |filename|timespan|dates
 |-|-|-
 |rd-lan|2253|2253-02-29
 
 ## Tears For Tarnor
+Overall timespan: ~ 4 years
 
 |filename|timespan|dates
 |-|-|-
 |rd-benson|2253|2253-10-23
 |||2253-10-24
-|rd-cave|2257-09-17
+|rd-cave|2257|2257-09-17
 |rd-smithson|2257|2257-02-10
 |||2257-09-10
 |rd-spaceport|2257|2257-04-10
-|2257-06-10
+|||2257-06-10
 
 ## Paranoia
+Overall timespan: 1 day
 
 |filename|timespan|dates
 |-|-|-
 |rd_subject|2260|2260-05-26
 
 ## BioGen Corporation
+Overall timespan: 1 day
 
 |filename|timespan|dates
 |-|-|-
