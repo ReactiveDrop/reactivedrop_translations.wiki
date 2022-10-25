@@ -125,7 +125,7 @@ Overall timespan: ~2 years (exception: easter egg mail)
 |||2232-11-24
 |||2232-11-31
 |||2232-12-14
-||||2233-01-03
+|||2233-01-03
 
 ## Nam Humanum
 Overall timespan: >3 years
