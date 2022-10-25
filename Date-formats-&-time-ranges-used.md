@@ -67,7 +67,7 @@ Overall timespan: 30 years
 * **2263**: BioGen Corporation
 
 ## Jacob's Rest
-Overall timespan: 12 days (exception: two old spam mails)
+Overall timespan: 13 days (exception: two old spam mails)
 
 |filename|timespan|dates
 |-|-|-
