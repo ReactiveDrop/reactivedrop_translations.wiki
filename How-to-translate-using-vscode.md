@@ -61,33 +61,33 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 `^\t\t`
 
 ### Get german lines
-`(?<=german": ).*$` finds with lookbehind `german": `, then any character `.` in any repetition `*` and then end of line `$`
-`(?<= )"(.*?)"(?=,)` match any string which is predecessed by a space ` `, and has an Comma `,` ahead  
-`(?<=german": )(?<= )"(.*?)"(?=,)` same with german only in its key  
-`(?<=german": )(?<=\s)"(.*?)"(?=,)` `\s` for any whitespace char  
-`(?<=german": ")(.*?)(?=",)` same selection but without quotation marks  
-`(?<=".*")\S(.*?)(?=")` lookbehind for a key in a string, filter out `\S` (non-whitespace chars), lookahead and find end of value `"`  
-`(?<!".*english.*")(?<=".*")\S(.*?)(?=")` filter out lines with the english helper strings  
-`^"(?!\[english).*clip` search for the word 'clip' in all non-english strings
+* `(?<=german": ).*$` finds with lookbehind `german": `, then any character `.` in any repetition `*` and then end of line `$`
+* `(?<= )"(.*?)"(?=,)` match any string which is predecessed by a space ` `, and has an Comma `,` ahead
+* `(?<=german": )(?<= )"(.*?)"(?=,)` same with german only in its key
+* `(?<=german": )(?<=\s)"(.*?)"(?=,)` `\s` for any whitespace char
+* `(?<=german": ")(.*?)(?=",)` same selection but without quotation marks
+* `(?<=".*")\S(.*?)(?=")` lookbehind for a key in a string, filter out `\S` (non-whitespace chars), lookahead and find end of value `"`
+* `(?<!".*english.*")(?<=".*")\S(.*?)(?=")` filter out lines with the english helper strings
+* `^"(?!\[english).*clip` search for the word 'clip' in all non-english strings
 
 ### Remove english lines
-`\s*(?="\[english)(.*?)\n\s*` replace with `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
+* `\s*(?="\[english)(.*?)\n\s*` replace with `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
 
 ### Remove comments
-`// .*\n` replace with nothing
+* `// .*\n` replace with nothing
 
 ### Remove empty lines
-`\n\n` replace with `\n`
+* `\n\n` replace with `\n`
 
 ### Mark keys only (for comparisons)
-`^\s*"(.*?)"`
+* `^\s*"(.*?)"`
 
 ### Search for incorrect line endings
-`^\s(?!\/\/)(?!GAME).*(?<!(\{|\}))(?<!")$`
+* `^\s(?!\/\/)(?!GAME).*(?<!(\{|\}))(?<!")$`
 
 # Useful vscode extensions
-[DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)  
-[Sync Scroll](https://marketplace.visualstudio.com/items?itemName=dqisme.sync-scroll)  
-[Valve Keyvalues File Suppport](https://marketplace.visualstudio.com/items?itemName=GEEKiDoS.vdf)  
-[Go](https://marketplace.visualstudio.com/items?itemName=golang.Go)  
-[GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+* [DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)
+* [Sync Scroll](https://marketplace.visualstudio.com/items?itemName=dqisme.sync-scroll)
+* [Valve Keyvalues File Support](https://marketplace.visualstudio.com/items?itemName=GEEKiDoS.vdf)
+* [Go](https://marketplace.visualstudio.com/items?itemName=golang.Go)
+* [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
