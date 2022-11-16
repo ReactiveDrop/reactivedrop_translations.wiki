@@ -4,6 +4,8 @@
 * DeepL for Visual Studio Code - to work with the DeepL API inside vscode
 * ~~Go - to execute helpful scripts in utils folder~~ just execute utils\translation-sync-tool.exe in a cmd window (you can't see the output if you execute it directly, although it will do its work regardless)
 * Valve KeyValue Files Support - for colored code in vdf-files
+* Gitlens - helpful while working with git
+* Markdown All in One - helpful while working with md-files
 
 Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it in conjunction with github.
 
