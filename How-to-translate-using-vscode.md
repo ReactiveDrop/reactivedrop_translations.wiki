@@ -1,5 +1,5 @@
 # Visual Studio Code
-[vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use 3 of them for this translation project:
+[vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use 5 of them for this translation project:
 ![vscode extensions](https://i.imgur.com/rIiNq2L.png)
 * DeepL for Visual Studio Code - to work with the DeepL API inside vscode
 * ~~Go - to execute helpful scripts in utils folder~~ just execute utils\translation-sync-tool.exe in a cmd window (you can't see the output if you execute it directly, although it will do its work regardless)
