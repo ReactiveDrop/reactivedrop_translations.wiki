@@ -35,6 +35,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Antlion Guard    | Wächterwanze      |
 | Antlion Guardian | Hüterwanze        |
 | Boomer           | Boomer            |
+| Buzzer           | Schnarre          |
 | Drone            | Drohne            |
 | Drone Jumper     | Träger-Drohne     |
 | Harvester        | Raffer            |
