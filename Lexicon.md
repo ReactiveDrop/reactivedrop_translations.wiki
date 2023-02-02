@@ -42,7 +42,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Mortarbug        | Mörserkäfer       |
 | Parasite         | Parasit           |
 | Ranger           | Schütze           |
-| Shaman           | Schamane          |
+| Mender           | Heiler            |
 | Shieldbug        | Schildkäfer       |
 | Summoner Drone   | Beschwörer-Drohne |
 | Swarm Eggs       | Parasiteneier     |
