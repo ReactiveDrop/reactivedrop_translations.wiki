@@ -87,7 +87,8 @@ Please don't hesitate to add some more if you find similar words :)
 
 |        English        |         German         |
 |-----------------------|------------------------|
-| Ammo Satchel          | Munitionskiste         |
+| Ammo Satchel          | Munitionslager         |
+| Ammo stash            | Munitionskiste         |
 | Autogun               | Autogun                |
 | Combat Rifle          | Kampfgewehr            |
 | Grenade Launcher      | Granatwerfer           |
