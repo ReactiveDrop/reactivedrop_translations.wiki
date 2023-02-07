@@ -23,6 +23,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Mission                                 | Einsatz                                |
 | Offhand item                            | Zusatzausrüstung                       |
 | Onslaught                               | Ansturm                                |
+| Skill                                   | Fertigkeit                             |
 | Swarm                                   | Alien                                  |
 | Team Kill                               | Team Kill                              |
 | Wire hack                               | Stromkreis hack                        |
