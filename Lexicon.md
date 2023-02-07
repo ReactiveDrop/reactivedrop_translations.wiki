@@ -24,7 +24,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Offhand item                            | Zusatzausrüstung                       |
 | Onslaught                               | Ansturm                                |
 | Skill                                   | Fertigkeit                             |
-| Swarm                                   | Alien                                  |
+| Swarm                                   | Schwarm                                |
 | Team Kill                               | Team Kill                              |
 | Wire hack                               | Stromkreis hack                        |
 
