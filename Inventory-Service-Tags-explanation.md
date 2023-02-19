@@ -17,3 +17,14 @@ The remaining rarities are special:
 - Strange is a potential future item rarity that will track a stat, much like TF2's Strange item rarity.
 
 Slot is where an item can be equipped. Currently the only inventory item equip slot is Medal, but there may be more added in the future.
+
+# Item IDs
+
+Item IDs are divided into ranges for ease of management:
+
+- 0XXXXXXXX: automated and community medals
+- 100000XXX: map stamp donations
+- 100001XXX: (possible future addition) marine suits
+- 100002XXX: (possible future addition) primary and secondary weapons
+- 100003XXX: (possible future addition) extra (off-hand) weapons
+- 9XXXXXXXX: unique medals (contest winners, developer joke medals, etc)
