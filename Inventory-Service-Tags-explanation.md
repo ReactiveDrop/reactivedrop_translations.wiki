@@ -28,4 +28,5 @@ Item IDs are divided into ranges for ease of management:
 - 100002XXX: (possible future addition) primary and secondary weapons
 - 100003XXX: (possible future addition) extra (off-hand) weapons
 - 100004XXX: (possible future addition) crafting items
+- 100005XXX: (possible future addition) stat tracking tag helper items
 - 900000XXX: unique medals (contest winners, developer joke medals, etc)
