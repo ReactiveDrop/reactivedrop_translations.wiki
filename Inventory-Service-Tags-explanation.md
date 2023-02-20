@@ -29,5 +29,6 @@ Item IDs are divided into ranges for ease of management:
 - 000004XXX: (possible future addition) crafting items
 - 000005XXX: (possible future addition) "strange" rarity tag tools
 - 000006XXX: (possible future addition) "strange" rarity generators
+- 000007XXX: (possible future addition) playtime item generators
 - 100000XXX: map stamp donations
 - 900000XXX: unique medals (contest winners, developer joke medals, etc)
