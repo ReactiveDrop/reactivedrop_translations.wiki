@@ -48,7 +48,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Summoner Drone   | Beschwörer-Drohne |
 | Swarm Eggs       | Parasiteneier     |
 | Swarm Grubs      | Larven            |
-| Uberdrone        | Überdrohne        |
+| Uber Drone       | Überdrohne        |
 | Xenomite         | Xenomit           |
 
 ## Difficulties
