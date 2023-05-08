@@ -199,7 +199,7 @@ Overall timespan: 1 day
 |rd-lan|2253|2253-02-29
 
 ## Tears For Tarnor
-Overall timespan: ~ 4 years
+Overall timespan: ~4 years
 
 |filename|timespan|dates
 |-|-|-
