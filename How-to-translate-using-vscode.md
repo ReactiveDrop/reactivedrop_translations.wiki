@@ -84,6 +84,9 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 ### Mark keys only (for comparisons)
 * `^\s*"(.*?)"`
 
+### Search strings which don't start with an quotation mark
+* `\t([A-Za-z0-9-]+)`
+
 ### Search for incorrect line endings
 * `^\s(?!\/\/)(?!GAME).*(?<!(\{|\}))(?<!")$`
 
