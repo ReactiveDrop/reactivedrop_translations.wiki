@@ -90,6 +90,12 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 ### Search for incorrect line endings
 * `^\s(?!\/\/)(?!GAME).*(?<!(\{|\}))(?<!")$`
 
+### Count all translateable lines
+If you want to find out how much there is to translate, search in the whole project for files including `*eng*` and files excluding `*_loc_*`.
+
+At the time of writing the result were **11.795** lines :)
+* `(?!\s*($|//|\{|\}|list\]))(^((?!(^\s*$|<?xml|"lang"|"Language"|"Tokens"|"appid"|"itemid")).)*$)`
+
 # Useful vscode extensions
 * [DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)
 * [Sync Scroll](https://marketplace.visualstudio.com/items?itemName=dqisme.sync-scroll)
