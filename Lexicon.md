@@ -18,6 +18,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Heroes of the Interstellar Armed Forces | Helden der interstellaren Streitkräfte |
 | HoIAF                                   | HoIAF                                  |
 | Infested                                | Befallen                               |
+| Leaderboard                             | Rangliste                              |
 | Loadout                                 | Ausrüstung                             |
 | Muon                                    | Myon                                   |
 | Mission                                 | Einsatz                                |
