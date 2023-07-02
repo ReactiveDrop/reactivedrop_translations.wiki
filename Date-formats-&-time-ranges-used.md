@@ -227,6 +227,6 @@ Overall timespan: 1 day
 # Cross-references between storylines
 * **Research 7**: Mentions the destruction of Timor Station from **Jacob's Rest** on the 2252-12-30 in `rd_res_houghton5` whereas last mails in the mission "Timor Station" date to 2252-12-24, which means the Station has been destroyed in between these 2 dates.
 
-# Inconsistencies
+# Timebugs
 * **Jacob's Rest**: The last mail-date from "Rydberg Reactor" dates to 2252-12-25 whereas as mail 'nukeangermail' in "Timor Station" dates to 2252-12-24 - which can be assumed to have been sent at the date of the gameplay-happening according to the reference of behaviour.
 * **Lana's Escape**: All pda files include the invalid date 2253-02-29 
