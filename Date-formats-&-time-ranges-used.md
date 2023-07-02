@@ -53,7 +53,7 @@ These languages are in year-month-day order and use characters after each number
 
 # Used time ranges
 
-Different campaigns background shows the following time ranges in the stories.  
+Different campaigns background shows the following time ranges in their stories.  
 In this case, all data is formatted in YYYY-MM-DD assuming everything happens in the same century.
 
 ## Campaigns sorted by their newest used mail dates
