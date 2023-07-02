@@ -1,6 +1,7 @@
 # Languages using the untouched American English format
 
-This format is 12/20/52 - month/day/year, with two digits for each.
+This format is 12/20/52 - month/day/year, with two digits for each.  
+*No substantial updates since start of translation project.
 
 - czech\*
 - danish\*
@@ -13,8 +14,6 @@ This format is 12/20/52 - month/day/year, with two digits for each.
 - thai\*
 - turkish\*
 - vietnamese
-
-*These languages have not been substantially updated since the start of the Reactive Drop translation project.
 
 # Languages using an East Asian format
 
@@ -49,8 +48,6 @@ These languages are in year-month-day order and use characters after each number
 
 - swedish\*
 
-\*These languages have not been substantially updated since the start of the Reactive Drop translation project.
-
 # Used time ranges
 
 Different campaigns background shows the following time ranges in their stories.  
@@ -69,7 +66,8 @@ Overall timespan: 30 years
 * **2263**: BioGen Corporation
 
 ## Jacob's Rest
-Overall timespan: 14 days *exception: two old spam mails
+Overall timespan: 14 days  
+*Exception: two old spam mails
 
 |filename|timespan|dates
 |-|-|-
@@ -104,7 +102,8 @@ Overall timespan: 14 days *exception: two old spam mails
 |tutorialmail|2252|2252-12-18
 
 ## Accident 32
-Overall timespan: ~2 years *exception: easter egg mail
+Overall timespan: ~2 years  
+*Exception: easter egg mail
 
 |filename|timespan|dates
 |-|-|-
