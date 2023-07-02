@@ -1,6 +1,6 @@
 # Languages using the untouched American English format
 
-This format is 12/20/52 - day/month/year, with two digits for each.
+This format is 12/20/52 - month/day/year, with two digits for each.
 
 - czech\*
 - danish\*
