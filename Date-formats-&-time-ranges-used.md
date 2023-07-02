@@ -69,7 +69,7 @@ Overall timespan: 30 years
 * **2263**: BioGen Corporation
 
 ## Jacob's Rest
-Overall timespan: 14 days (exception: two old spam mails)
+Overall timespan: 14 days *exception: two old spam mails
 
 |filename|timespan|dates
 |-|-|-
@@ -78,12 +78,12 @@ Overall timespan: 14 days (exception: two old spam mails)
 |||2252-12-22
 |||2252-12-23
 |||2252-12-24
-|landingbaymail|2252|2252-11-15
+|landingbaymail|2252|2252-11-15*
 |||2252-12-18
 |||2252-12-19
 |||2252-12-20
 |||2252-12-21
-|minemails|2252|2252-10-08
+|minemails|2252|2252-10-08*
 |||2252-12-12
 |||2252-12-14
 |||2252-12-24
@@ -104,11 +104,11 @@ Overall timespan: 14 days (exception: two old spam mails)
 |tutorialmail|2252|2252-12-18
 
 ## Accident 32
-Overall timespan: ~2 years (exception: easter egg mail)
+Overall timespan: ~2 years *exception: easter egg mail
 
 |filename|timespan|dates
 |-|-|-
-|acc|2230-2233|2022-07-06
+|acc|2230-2233|2022-07-06*
 |||2230-10-19
 |||2231-01-04
 |||2231-03-19
