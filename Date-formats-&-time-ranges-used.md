@@ -1,7 +1,7 @@
 # Languages using the untouched American English format
 
 This format is 12/20/52 - month/day/year, with two digits for each.  
-*No substantial updates since start of translation project.
+*No substantial updates since start of the translation project.
 
 - czech\*
 - danish\*
