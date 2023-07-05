@@ -1,9 +1,9 @@
+Lines marked with an * did not receive substantial updates since start of the translation project.
+
 # The untouched American English format
 
-This format is 12/20/52 - month/day/year, with two digits for each.  
-*No substantial updates since start of the translation project.  
-
 These languages use the - untouched from the original - American English format.
+Its format is 12/20/52 - month/day/year, with two digits for each.  
 
 - czech\*
 - danish\*
