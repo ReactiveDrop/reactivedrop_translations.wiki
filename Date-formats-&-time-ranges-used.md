@@ -93,7 +93,6 @@ Overall timespan: ~2 years
 |          |           | 2232-11-31  |
 |          |           | 2232-12-14  |
 |          |           | 2233-01-03  |
-|          |           |             |
 
 ## Nam Humanum
 Overall timespan: >3 years
@@ -127,7 +126,6 @@ Overall timespan: >3 years
 |          |           | 2243-03-31 |
 |          |           | 2243-04-01 |
 |          |           | 2243-04-02 |
-|          |           |            |
 
 ## Jacob's Rest
 Overall timespan: 14 days  
@@ -176,7 +174,6 @@ Overall timespan: 13 days
 |          |          | 2252-12-26 |
 |          |          | 2252-12-27 |
 |          |          | 2252-12-30 |
-|          |          |            |
 
 ## Lana's Escape
 Overall timespan: 1 day
@@ -201,7 +198,6 @@ Overall timespan: ~9 years
 |          |           | 2252-10-13 |
 |          |           | 2254-02-02 |
 |          |           | 2254-02-03 |
-|          |           |            |
 
 ## Tears For Tarnor
 Overall timespan: ~4 years
@@ -215,7 +211,6 @@ Overall timespan: ~4 years
 |              |          | 2257-09-10 |
 | rd-spaceport | 2257     | 2257-04-10 |
 |              |          | 2257-06-10 |
-|              |          |            |
 
 ## Paranoia
 Overall timespan: 1 day
