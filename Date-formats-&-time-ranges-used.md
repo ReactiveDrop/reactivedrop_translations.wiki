@@ -2,7 +2,7 @@ Languages marked with an * did not receive substantial updates since start of th
 
 # American English format
 
-These languages use - untouched from the original - American English format.
+These languages use - untouched from the original - the American English format.
 Its format is 12/20/52 - month/day/year, with two digits for each.  
 
 - czech\*
