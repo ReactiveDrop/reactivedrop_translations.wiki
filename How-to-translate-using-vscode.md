@@ -36,7 +36,7 @@ Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* 
 
 ## If you do fail
 I f***** up hard, my commits are wrong, how can I get back to where I was?  
-Take a breath, make some copies of your hard work on your harddisk and reset back to the latest point where the main repo is. How?  
+Take a deep breath, cool down, make some copies of your hard work on your harddisk and reset back to the latest point where the main repo is. How?  
 
 Enter these 5 commands into your vscode's console:  
 `git remote add upstream https://github.com/ReactiveDrop/reactivedrop_translations`  
