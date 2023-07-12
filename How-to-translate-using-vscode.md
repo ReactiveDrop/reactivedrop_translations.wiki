@@ -60,6 +60,7 @@ There are for sure other services like DeepL but I'll use this one as my example
 ## Auto-translate using DeepL
 The DeepL-extension has its own settings including Api-Key, formality of translation and some more.
 ## Configuring DeepL
+Throw your Api Key in there, so DeepL knows it's your account which is asking for translation strings.
 ![api key in settings](https://i.imgur.com/kN1euL9.png)
 
 # Search and Replace using Regular Expressions
