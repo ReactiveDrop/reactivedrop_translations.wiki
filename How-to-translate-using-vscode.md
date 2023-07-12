@@ -34,6 +34,21 @@ CI are automatically executed checks on your freshly added stuff to ensure least
 Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* keys, the achievement-entries are not in sync between 563560_loc_*your_language*.vdf and reactivedrop_*your_language*.txt files. Solution: open up the utils folder and execute the translation-sync-tool to sync between these 2 files. It's easy to spot any changes made by the tool if you have a clean working tree (uncommited changes), if you don't have one, don't forget you can stash away stuff for now and get it back later.  
 ![stash](https://i.imgur.com/xnGm6OD.png)
 
+## If you do fail
+I f***** up hard, my commits are wrong, how can I get back to where I was?  
+Take a breath, make some copies of your hard work on your harddisk and reset back to the latest point where the main repo is. How?  
+
+Enter these 5 commands into your vscode's console:  
+`git remote add upstream https://github.com/ReactiveDrop/reactivedrop_translations`  
+`git fetch upstream`  
+`git checkout master`  
+`git reset --hard upstream/master`  
+`git push origin master --force`  
+
+![image](https://github.com/ReactiveDrop/reactivedrop_translations/assets/69652463/92e128ec-c32b-44bc-bb92-626ff95d57cc)
+
+Source: https://stackoverflow.com/questions/9646167/clean-up-a-fork-and-restart-it-from-the-upstream  
+
 # Translation API
 [DeepL](https://www.deepl.com/) is a translation service which doesn't cost anything (as long as you aren't translating > 500.000 characters per month).  
 
