@@ -18,7 +18,7 @@ What you do is create a fork (your own copy) to which you will commit your chang
 ## Merging
 Your codebase can be ahead (you did something) or behind (they did something) the changes in the [main repo](https://github.com/ReactiveDrop/reactivedrop_translations).  
 
-If your fork is behind, fetch and merge.  
+If your fork is behind, fetch and merge ... or just let it be done automatically with [this](https://github.com/apps/pull).  
 If your fork is behind and ahead at the same time, do the same, fetch and merge (and hope for no conflicts).
 ![fetch and merge](https://i.imgur.com/sKUxIGV.png)  
 
