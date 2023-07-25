@@ -108,7 +108,7 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 
 ### Count all translateable lines
 Want to find out how much there is to translate?  
-Search the whole project for files including `*eng*` and excluding `*_loc_*`.  
+Search the whole project for files including `*english*` and excluding `*_loc_*`.  
 At the time of writing the result were **11.706** lines :)
 * `(?!\s*($|//|\{|\}))(^((?!(<?xml|(.|..)list\]|"lang"|"Language"|"Tokens"|"appid"|"itemid")).)*$)`
 
