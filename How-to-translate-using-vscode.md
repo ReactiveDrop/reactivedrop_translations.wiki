@@ -69,7 +69,7 @@ vscode includes native support for [regular expressions](https://en.wikipedia.or
 Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d455-478a-afbe-b89e57df8569/Regular_Expressions_Cheat_Sheet.pdf) if you want to understand the syntax or want to create your own regex strings.
 ## General instructions
 1. Find your strings using the search-function and an regular expression
-2. Press Ctrl+Shift+L to (multi)select the found strings in your editor
+2. Press Ctrl+Shift+L to (multi)select the found string(s) in your editor
 2. Press F1 to open Command Palette, there, select 'DeepL: Translate' (select your preferred language once), press Enter and voilà, your selected text has been translated, ready for proofreading.
 
 ## Useful examples
