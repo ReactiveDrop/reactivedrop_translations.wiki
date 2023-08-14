@@ -31,7 +31,7 @@ As long as your PR isn't merged by an admin you can still make commits and they 
 CI are automatically executed checks on your freshly added stuff to ensure least mistakes possible.
 
 ### When ci-checks fail
-Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* keys, the achievement-entries are not in sync between 563560_loc_*your_language*.vdf and reactivedrop_*your_language*.txt files. Solution: open up the utils folder and execute the translation-sync-tool to sync between these 2 files. It's easy to spot any changes made by the tool if you have a clean working tree (uncommited changes), if you don't have one, don't forget you can stash away stuff for now and get it back later.  
+Click on Details, if the script stopped somewhere between the NEW_ACHIEVEMENT_* keys, the achievement-entries are not in sync between 563560_loc_*your_language*.vdf and reactivedrop_*your_language*.txt files. Solution: open up the utils folder and execute the translation-sync-tool to sync between these 2 files. It's easy to spot any changes made by the tool if you have a clean working tree (no uncommited changes), if you don't have one, don't forget you can stash away stuff for now and get it back later.  
 ![stash](https://i.imgur.com/xnGm6OD.png)
 
 ## If you do fail
