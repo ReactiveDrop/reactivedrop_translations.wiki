@@ -56,7 +56,7 @@ It translates into the following languages:
 Bulgarian, Chinese, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Indonesian, Italian, Japanese, Latvian, Lithuanian, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Turkish  
   
 You just need an account and an API-Key, you'll find one [here](https://www.deepl.com/account/summary) after you created your account.  
-There are for sure other services like DeepL but I'll use this one as my example here.
+There are for sure other services like DeepL (eg. libretranslate) but I'll use this one as my example here.
 ## Auto-translate using DeepL
 The DeepL-extension has its own settings including Api-Key, formality of translation and some more.
 ## Configuring DeepL
