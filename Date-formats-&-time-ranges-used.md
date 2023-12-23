@@ -15,7 +15,6 @@ Its format is 12/20/52 - month/day/year, with two digits for each.
 - russian
 - thai\*
 - turkish\*
-- vietnamese
 
 # East Asian format
 
@@ -35,6 +34,7 @@ These languages are in year-month-day order and use characters after each number
 - italian
 - portuguese
 - spanish
+- vietnamese
 
 **20-12-52** (day-month-year)
 
