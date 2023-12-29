@@ -97,7 +97,7 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 ### Remove empty lines
 * `\n\n` replace with `\n`
 
-### Mark keys only (for comparisons)
+### Select keys only (for comparisons)
 * `^\s*"(.*?)"`
 
 ### Search strings which don't start with an quotation mark
