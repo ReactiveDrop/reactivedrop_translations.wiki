@@ -78,13 +78,12 @@ Press Ctrl+Shift+F to open the project-wide search and enable regex again
 (probably filter on *.txt files to ignore vdf-files which do not follow the standard of intending new lines)  
 `^\t\t`
 
-### Get german lines
+### Some example lines
 * `(?<=german": ).*$` finds with lookbehind `german": `, then any character `.` in any repetition `*` and then end of line `$`
 * `(?<= )"(.*?)"(?=,)` match any string which is predecessed by a space ` `, and has an Comma `,` ahead
 * `(?<=german": )(?<= )"(.*?)"(?=,)` same with german only in its key
 * `(?<=german": )(?<=\s)"(.*?)"(?=,)` `\s` for any whitespace char
 * `(?<=german": ")(.*?)(?=",)` same selection but without quotation marks
-* `(?<=".*")\S(.*?)(?=")` lookbehind for a key in a string, filter out `\S` (non-whitespace chars), lookahead and find end of value `"`
 * `^"(?!\[english).*clip` search for the word 'clip' in all non-english strings
 
 ### Remove english lines
