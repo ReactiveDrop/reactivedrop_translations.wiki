@@ -3,14 +3,18 @@ Over time I collected a list of words which I keep checking from time to time to
 Please don't hesitate to add some more if you find similar words :)
 
 <!-- You can use https://www.tablesgenerator.com/markdown_tables to generate / update tables without having to do the formatting manually! -->
+<!-- Or if you use vscode, install 'TakumiI.markdowntable' from the extensions marketplace -->
 
 ## General
 
-|                 English                 |                 German                 |
-|-----------------------------------------|----------------------------------------|
+| English                                 | German                                 |
+| --------------------------------------- | -------------------------------------- |
 | Accuracy                                | Zielgenauigkeit                        |
+| Bounty                                  | Prämie                                 |
+| Briefing                                | Einsatzbesprechung                     |
 | Campaign                                | Feldzug                                |
 | Computer hack                           | Computer hack                          |
+| Crafting                                | Handwerk                               |
 | Dropship                                | Landungsschiff                         |
 | Fast reload                             | Rasches Nachladen                      |
 | Friendly Fire                           | Freundbeschuss                         |
@@ -20,19 +24,20 @@ Please don't hesitate to add some more if you find similar words :)
 | Infested                                | Befallen                               |
 | Leaderboard                             | Rangliste                              |
 | Loadout                                 | Ausrüstung                             |
-| Muon                                    | Myon                                   |
 | Mission                                 | Einsatz                                |
-| Offhand item                            | Zusatzausrüstung                       |
+| Mission Bounties                        | Einsatzprämien                         |
+| Muon                                    | Myon                                   |
+| Notification                            | Mitteilung                             |
 | Onslaught                               | Ansturm                                |
 | Skill                                   | Fertigkeit                             |
-| Swarm                                   | Schwarm                                |
 | Team Kill                               | Team Kill                              |
 | Wire hack                               | Stromkreis hack                        |
 
 ## Aliens
 
-|      English     |       German      |
-|------------------|-------------------|
+| English          | German            |
+| ---------------- | ----------------- |
+| Alien            | Alien             |
 | Alien Queen      | Alien Königin     |
 | Antlion Guard    | Wächterwanze      |
 | Antlion Guardian | Hüterwanze        |
@@ -47,6 +52,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Mender           | Heiler            |
 | Shieldbug        | Schildkäfer       |
 | Summoner Drone   | Beschwörer-Drohne |
+| Swarm            | Schwarm           |
 | Swarm Eggs       | Parasiteneier     |
 | Swarm Grubs      | Larven            |
 | Uber Drone       | Überdrohne        |
@@ -54,25 +60,30 @@ Please don't hesitate to add some more if you find similar words :)
 
 ## Difficulties
 
-| English |   German   |
-|---------|------------|
-| Easy    | Einfach    |
-| Normal  | Normal     |
-| Hard    | Schwer     |
-| Insane  | Wahnsinnig |
-| Brutal  | Brutal     |
+| English    | German             |
+| ---------- | ------------------ |
+| Difficulty | Schwierigkeitsgrad |
+| Easy       | Einfach            |
+| Normal     | Normal             |
+| Hard       | Schwer             |
+| Insane     | Wahnsinnig         |
+| Brutal     | Brutal             |
 
 ## Equipment
 
-|           English          |         German        |
-|----------------------------|-----------------------|
+| English                    | German                |
+| -------------------------- | --------------------- |
 | Electric Armor             | Elektroschock-Rüstung |
+| Equipment                  | Ausrüstung            |
+| Flare                      | Fackel                |
 | Freeze grenade             | Frost-Granate         |
 | Hornet Barrage             | Raketen-Sperrfeuer    |
 | Incendiary Mines           | Brandmine             |
 | Laser Tripmines            | Haftmine              |
+| Offhand item               | Zusatzausrüstung      |
 | Personal Heal Kit / Medkit | Erste-Hilfe-Spritze   |
 | Stun grenade               | Elektroschock-Granate |
+| Tesla Trap                 | Teslaspule            |
 
 ## Marines
 
@@ -86,21 +97,23 @@ Please don't hesitate to add some more if you find similar words :)
 
 ## Weapons
 
-|        English        |         German         |
-|-----------------------|------------------------|
+| English               | German                 |
+| --------------------- | ---------------------- |
 | Ammo Satchel          | Munitionslager         |
 | Ammo stash            | Munitionskiste         |
 | Autogun               | Autogun                |
+| Cannon Sentry         | Granaten-Wächter       |
 | Combat Rifle          | Kampfgewehr            |
+| Freeze Sentry Gun     | Frost-Wächter          |
 | Grenade Launcher      | Granatwerfer           |
-| Marksman Rifle        | Scharfschützengewehr   |
-| Medical SMG           | Sanitäter SMG          |
-| Medical Gun           | Mobile Heileinheit     |
-| Medical Amplifier Gun | Mobile Amp-Heileinheit |
 | Heal Beacon           | Heilkreis              |
+| Incendiary Sentry Gun | Brandgeschoss-Wächter  |
+| Marksman Rifle        | Scharfschützengewehr   |
+| Medical Amplifier Gun | Mobile Amp-Heileinheit |
+| Medical Gun           | Mobile Heileinheit     |
+| Medical SMG           | Sanitäter SMG          |
 | Rail Rifle            | Schienengewehr         |
 | Sentry Gun            | Minigun-Wächter        |
 | Sentry Gun Case       | Minigun-Wächter Kiste  |
-| Incendiary Sentry Gun | Brandgeschoss-Wächter  |
-| Cannon Sentry         | Granaten-Wächter       |
-| Freeze Sentry Gun     | Frost-Wächter          |
+| Tesla Cannon          | Tesla-Kanone           |
+| Weapon                | Waffe                  |
