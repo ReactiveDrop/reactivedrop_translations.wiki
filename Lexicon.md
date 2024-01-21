@@ -15,6 +15,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Campaign                                | Feldzug                                |
 | Computer hack                           | Computer hack                          |
 | Crafting                                | Handwerk                               |
+| Crafting materials                      | Handwerksmaterialien                   |
 | Dropship                                | Landungsschiff                         |
 | Fast reload                             | Rasches Nachladen                      |
 | Friendly Fire                           | Freundbeschuss                         |
@@ -27,7 +28,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Mission                                 | Einsatz                                |
 | Mission Bounties                        | Einsatzprämien                         |
 | Muon                                    | Myon                                   |
-| Notification                            | Mitteilung                             |
+| Notification                            | Benachrichtigung                       |
 | Onslaught                               | Ansturm                                |
 | Skill                                   | Fertigkeit                             |
 | Team Kill                               | Team Kill                              |
