@@ -263,6 +263,10 @@ Overall timespan: ~10 years
 | 2252-12-31 | Biomass 0       |
 | 2252-12-30 | Parasite 0      |
 | 2252-12-31 | Grub 0/1        |
+| 2253-02-13 | Buzzer 0        |
+| 2253-02-14 | Buzzer 1        |
+| 2253-02-16 | Buzzer 2/3      |
+| 2253-02-17 | Buzzer 4        |
 | 2253-03-22 | Mortarbug 0     |
 | 2253-03-25 | Mortarbug 3     |
 | 2253-03-28 | Mortarbug 4     |
@@ -273,10 +277,6 @@ Overall timespan: ~10 years
 | 2253-06-16 | Parasite 2      |
 | 2253-06-18 | Biomass 2       |
 | 2253-06-20 | Grub 2/5/6      |
-| 2253-02-13 | Buzzer 0        |
-| 2253-02-14 | Buzzer 1        |
-| 2253-02-16 | Buzzer 2/3      |
-| 2253-02-17 | Buzzer 4        |
 
 
 # Cross-references between storylines
