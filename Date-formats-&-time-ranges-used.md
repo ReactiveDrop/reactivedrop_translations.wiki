@@ -48,7 +48,7 @@ These languages are in year-month-day order and use characters after each number
 
 **52-12-20** (year-month-day)
 
-- swedish\*
+- swedish
 
 # Used time ranges
 
