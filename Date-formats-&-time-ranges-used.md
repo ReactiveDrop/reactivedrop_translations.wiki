@@ -285,4 +285,3 @@ Overall timespan: ~10 years
 # Timebugs
 * **Jacob's Rest**: The last mail-date from "Rydberg Reactor" dates to 2252-12-25 whereas as mail 'nukeangermail' in "Timor Station" dates to 2252-12-24 - which can be assumed to have been sent at the date of the gameplay-happening according to the reference of behaviour.  
 * **Swarmopedia**: All articles are written in the year "43" or "53". If that's the case then all entries are very old, from 2143 or 2153, or have been written in between the campaigns happening.
-* **Swarmopedia**: The Antlionguards date is off
