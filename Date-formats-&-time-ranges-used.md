@@ -247,7 +247,7 @@ Overall timespan: 49 years
 
 ## Swarmopedia
 Overall timespan: ~10 years  
-*Exception: Antlionguard timebug
+*Exception: Antlionguard easteregg date
 
 | date       | species         |
 | ---------- | --------------- |
