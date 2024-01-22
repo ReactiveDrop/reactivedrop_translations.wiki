@@ -1,4 +1,4 @@
-Languages marked with an * did not receive substantial updates since start of the translation project.
+Languages marked with an * did not receive substantial updates since the translation project was started.
 
 # American English format
 
