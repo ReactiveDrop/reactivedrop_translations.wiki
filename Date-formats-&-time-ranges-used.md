@@ -245,9 +245,44 @@ Overall timespan: 49 years
 | rd-newfacilities     | 2254-02-02 | Tears For Tarnor |
 | rd-spaceport         | 2257-05-10 | Tears For Tarnor |
 
+## Swarmopedia
+Overall timespan: ~10 years  
+*Exception: Antlionguard timebug
+
+| date       | species         |
+| ---------- | --------------- |
+| 2203-04-01 | Antlionguard 0* |
+| 2243-03-28 | Drone 0         |
+| 2243-04-03 | Drone 1         |
+| 2243-04-14 | Drone 2         |
+| 2243-04-20 | Drone 3         |
+| 2243-04-25 | Shieldbug 0     |
+| 2243-04-26 | Shieldbug 1     |
+| 2243-05-02 | Shieldbug 2     |
+| 2243-05-05 | Shieldbug 3/5   |
+| 2252-12-31 | Biomass 0       |
+| 2252-12-30 | Parasite 0      |
+| 2252-12-31 | Grub 0/1        |
+| 2253-03-22 | Mortarbug 0     |
+| 2253-03-25 | Mortarbug 3     |
+| 2253-03-28 | Mortarbug 4     |
+| 2253-04-02 | Mender 0        |
+| 2253-04-05 | Mender 1        |
+| 2253-04-06 | Mender 3        |
+| 2253-04-20 | Mender 4        |
+| 2253-06-16 | Parasite 2      |
+| 2253-06-18 | Biomass 2       |
+| 2253-06-20 | Grub 2/5/6      |
+| 2253-02-13 | Buzzer 0        |
+| 2253-02-14 | Buzzer 1        |
+| 2253-02-16 | Buzzer 2/3      |
+| 2253-02-17 | Buzzer 4        |
+
+
 # Cross-references between storylines
 * **Research 7**: Mentions the destruction of Timor Station from **Jacob's Rest** on the 2252-12-30 in `rd_res_houghton5` whereas last mails in the mission "Timor Station" date to 2252-12-24, which means the Station has been destroyed in between these 2 dates.
 
 # Timebugs
 * **Jacob's Rest**: The last mail-date from "Rydberg Reactor" dates to 2252-12-25 whereas as mail 'nukeangermail' in "Timor Station" dates to 2252-12-24 - which can be assumed to have been sent at the date of the gameplay-happening according to the reference of behaviour.  
-* Swarmopedia: All articles are written in the year "53". If that's the case then all entries are very old, from 2153, or have been written in between the campaigns happening.
+* Swarmopedia: All articles are written in the year "43" or "53". If that's the case then all entries are very old, from 2143 or 2153, or have been written in between the campaigns happening.
+* Swarmopedia: The Antlionguards date is off
