@@ -1,10 +1,10 @@
 # Visual Studio Code
 [vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use these for my translation project:
 ![vscode extensions](https://github.com/ReactiveDrop/reactivedrop_translations/assets/69652463/7bdff2ec-cd7e-442c-9e7e-ffac7abb71ba)
-* Code Spell Checker - Helps with finding typos
-* Code Spell Checker - Additional dictionary (needs to be explicitly added after installation, just read the extensions readme)
-* Gitlens - Helpful while working with git
-* Markdown All in One - Helpful while working with md-files (like this article)
+* Code Spell Checker - helps with finding typos
+* Code Spell Checker - additional dictionary (needs to be explicitly added after installation, just read the extensions readme)
+* Gitlens - helpful while working with git
+* Markdown All in One - helpful while working with md-files (like this article)
 * Markdown Table - i use this to autoformat the tables in the lexicon (in this wiki)
 * Source Engine Support - for colored code in vdf- and txt-files
 * DeepL for Visual Studio Code - to work with the DeepL API inside vscode
