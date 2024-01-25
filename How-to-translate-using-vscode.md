@@ -1,11 +1,13 @@
 # Visual Studio Code
-[vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use 5 of them for this translation project:
-![vscode extensions](https://i.imgur.com/rIiNq2L.png)
+[vscode](https://code.visualstudio.com/) is a modern, open-source and free texteditor with tons of extensions, I use these for my translation project:
+![vscode extensions](https://github.com/ReactiveDrop/reactivedrop_translations/assets/69652463/7bdff2ec-cd7e-442c-9e7e-ffac7abb71ba)
+* Code Spell Checker - Helps with finding typos
+* Code Spell Checker - Additional dictionary (needs to be explicitly added after installation, just read the extensions readme)
+* Gitlens - Helpful while working with git
+* Markdown All in One - Helpful while working with md-files (like this article)
+* Markdown Table - i use this to autoformat the tables in the lexicon (in this wiki)
+* Source Engine Support - for colored code in vdf- and txt-files
 * DeepL for Visual Studio Code - to work with the DeepL API inside vscode
-* ~~Go - to execute helpful scripts in utils folder~~ just execute utils\translation-sync-tool.exe in a cmd window (you can't see the output if you execute it directly, although it will do its work regardless)
-* Valve KeyValue Files Support - for colored code in vdf-files
-* Gitlens - helpful while working with git
-* Markdown All in One - helpful while working with md-files
 
 Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT CLI](https://git-scm.com/downloads) to use it in conjunction with github.
 
