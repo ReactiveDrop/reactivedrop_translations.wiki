@@ -78,7 +78,7 @@ Here's a [cheat sheet](https://download.microsoft.com/download/c/3/e/c3ef6850-d4
 ### Search for recently added strings after a sync by the main repo
 Press Ctrl+Shift+F to open the project-wide search and enable regex again
 (probably filter on *.txt files to ignore vdf-files which do not follow the standard of intending new lines)  
-`^\t\t`
+Use this `^\t\t` in the searchbox and something like this `*german*` in the box 'files to include' to get all untranslated lines
 
 ### Some example lines
 * `(?<=german": ).*$` finds with lookbehind `german": `, then any character `.` in any repetition `*` and then end of line `$`
