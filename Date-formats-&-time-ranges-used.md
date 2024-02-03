@@ -284,4 +284,9 @@ Overall timespan: ~10 years
 
 # Timebugs
 * **Jacob's Rest**: The last mail-date from "Rydberg Reactor" dates to 2252-12-25 whereas as mail 'nukeangermail' in "Timor Station" dates to 2252-12-24 - which can be assumed to have been sent at the date of the gameplay-happening according to the reference of behaviour.  
-* **Swarmopedia**: All articles are written in the year "43" or "53". If that's the case then all entries are very old, from 2143 or 2153, or have been written in between the campaigns happening.
+* **Swarmopedia**: All articles are written in the year "43" or "53". If that's the case then all entries are very old, from 2243 or 2253, or have been written in between the campaigns happening.
+
+# The right century
+Through the fact that the game uses a 2 digit formatting for its dates years, it isn't clear in which century the lore is.
+* **21st century**: The workshop campaign [Accident 32](https://steamcommunity.com/sharedfiles/filedetails/?id=2814753147) has an description text using the year 2032. This add-on has been made official later on. The descriptive text didn't make it into the games files.
+* **23rd century**: expansionnews_english.txt contains lore about the Interstellar Expansion Act of 2202, which celebrates its 50th Anniversary. Althought this newsfile only exists in the games files (since it was released with the original Alien Swarm in 2010) but is never used in the game.  The headline of that article has been integrated into the new main menus newsticker.
