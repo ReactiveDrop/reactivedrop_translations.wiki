@@ -1,5 +1,7 @@
 This is a collection of all the signage textures which can be translated [in here](https://github.com/ReactiveDrop/reactivedrop_translations/tree/master/misc/signage). As you need some tools to even see them and a little bit of starting context is helpful for the translation, I've made some pictures for you :)
 
+If you want to find out where a single texture is used you'll need to find its texture name [in this repo](https://github.com/ReactiveDrop/reactivedrop_public_src)
+
 materials/decals/decalsigncaution001b  
 ![image](https://github.com/ReactiveDrop/reactivedrop_translations/assets/69652463/c5651087-93bf-4412-8c88-7650ab168057)
 
