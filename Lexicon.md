@@ -19,6 +19,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Crafting materials                      | Handwerksmaterialien                   |
 | Dropship                                | Landungsschiff                         |
 | Fast reload                             | Rasches Nachladen                      |
+| Flinching                               | Zurückschrecken                        |
 | Friendly Fire                           | Freundbeschuss                         |
 | Hardcore Friendly Fire                  | Hardcore-Freundbeschuss                |
 | Heroes of the Interstellar Armed Forces | Helden der interstellaren Streitkräfte |
@@ -31,6 +32,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Mission Bounties                        | Einsatzprämien                         |
 | Muon                                    | Myon                                   |
 | Notification                            | Benachrichtigung                       |
+| Office of Consensus Maintenance         | Büro für Konsenspflege                 |
 | Onslaught                               | Ansturm                                |
 | Skill                                   | Fertigkeit                             |
 | Team Kill                               | Team Kill                              |
@@ -90,8 +92,8 @@ Please don't hesitate to add some more if you find similar words :)
 
 ## Marines
 
-|     English     |      German      |
-|-----------------|------------------|
+| English         | German           |
+| --------------- | ---------------- |
 | Marine          | Soldat           |
 | Medic           | Sanitäter        |
 | Officer         | Offizier         |
