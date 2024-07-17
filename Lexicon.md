@@ -17,6 +17,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Computer hack                           | Computer hack                          |
 | Crafting                                | Handwerk                               |
 | Crafting materials                      | Handwerksmaterialien                   |
+| Debriefing                              | Einsatznachbesprechung                 |
 | Dropship                                | Landungsschiff                         |
 | Fast reload                             | Rasches Nachladen                      |
 | Flinching                               | Zurückschrecken                        |
