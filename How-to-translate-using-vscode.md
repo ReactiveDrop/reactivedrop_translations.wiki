@@ -9,7 +9,7 @@
 * Source Engine Support - for colored code in vdf- and txt-files
 * DeepL for Visual Studio Code - to work with the DeepL API inside vscode
 
-Visual Studio Code has an native UI/UX for git, but you still need to install the [GIT](https://git-scm.com/downloads) to use it in conjunction with github.
+Visual Studio Code has an native UI/UX for git, but you still need to install [GIT](https://git-scm.com/downloads) to use it in conjunction with github.
 
 # Working with Github
 ## Forking
