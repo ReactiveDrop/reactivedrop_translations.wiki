@@ -112,9 +112,3 @@ Search the whole project for files including `*english*` and excluding `*_loc_*`
 At the time of writing the result were **11.706** lines :)
 * `(?!\s*($|//|\{|\}))(^((?!(<?xml|(.|..)list\]|"lang"|"Language"|"Tokens"|"appid"|"itemid")).)*$)`
 
-# Useful vscode extensions
-* [DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)
-* [Sync Scroll](https://marketplace.visualstudio.com/items?itemName=dqisme.sync-scroll)
-* [Valve Keyvalues File Support](https://marketplace.visualstudio.com/items?itemName=GEEKiDoS.vdf)
-* [Go](https://marketplace.visualstudio.com/items?itemName=golang.Go)
-* [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
