@@ -110,5 +110,5 @@ Use this `^\t\t` in the searchbox and something like this `*german*` in the box 
 Want to find out how much there is to translate?  
 Search the whole project for files including `*english*` and excluding `*_loc_*`.  
 At the time of writing the result were **11.706** lines :)
-* `(?!\s*($|//|\{|\}))(^((?!(<?xml|(.|..)list\]|"lang"|"Language"|"Tokens"|"appid"|"itemid")).)*$)`
+* `(?!\s*($|//|\{|\}))(^((?!(<?xml|(.|..)list\]|"lang"|"Language"|"Tokens"|"appid"|"itemid"|english)).)*$)`
 
