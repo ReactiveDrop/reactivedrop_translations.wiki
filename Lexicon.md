@@ -79,6 +79,8 @@ Please don't hesitate to add some more if you find similar words :)
 
 | English                    | German                |
 | -------------------------- | --------------------- |
+| Assault Jets               | Raketenrucksack       |
+| Blink Pack                 | Teleporterpack        |
 | Electric Armor             | Elektroschock-Rüstung |
 | Equipment                  | Ausrüstung            |
 | Flare                      | Fackel                |
