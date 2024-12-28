@@ -23,12 +23,13 @@ Slot is where an item can be equipped. Currently the only inventory item equip s
 Item IDs are divided into ranges for ease of management:
 
 - 000000XXX: automated and community medals
-- 000001XXX: (possible future addition) marine suits
-- 000002XXX: (possible future addition) primary and secondary weapons
-- 000003XXX: (possible future addition) extra (off-hand) weapons
-- 000004XXX: (possible future addition) crafting items
-- 000005XXX: (possible future addition) "strange" rarity tag tools
-- 000006XXX: (possible future addition) "strange" rarity generators
-- 000007XXX: (possible future addition) playtime item generators
+- 000001XXX: marine suits
+- 000002XXX: primary and secondary weapons
+- 000003XXX: extra (off-hand) weapons
+- 000004XXX: crafting items
+- 000005XXX: "strange" rarity tag tools
+- 000006XXX: "strange" rarity generators
+- 000007XXX: playtime item generators
+- 002XXXXXX: external rewards (eg. Twitch drops) - can only be granted once per account; do not reuse
 - 100000XXX: map stamp donations
-- 900000XXX: unique medals (contest winners, developer joke medals, etc)
+- 9XXXXXXXX: unique items (contest winners, developer joke medals, etc)
