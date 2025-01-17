@@ -13,6 +13,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Bounty                                  | Prämie                                 |
 | Briefing                                | Einsatzbesprechung                     |
 | Campaign                                | Feldzug                                |
+| Challenge                               | Herausforderung                        |
 | Commander Profile                       | Kommandantenprofil                     |
 | Computer hack                           | Computer hack                          |
 | Crafting                                | Handwerk                               |
