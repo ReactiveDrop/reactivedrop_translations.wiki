@@ -10,6 +10,7 @@ Please don't hesitate to add some more if you find similar words :)
 | English                                 | German                                 |
 | --------------------------------------- | -------------------------------------- |
 | Accuracy                                | Zielgenauigkeit                        |
+| Blueprint                               | Bauplan                                |
 | Bounty                                  | Prämie                                 |
 | Briefing                                | Einsatzbesprechung                     |
 | Campaign                                | Feldzug                                |
