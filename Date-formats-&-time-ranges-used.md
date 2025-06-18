@@ -283,7 +283,7 @@ Overall timespan: ~10 years
 * **Research 7**: Mentions the destruction of Timor Station from **Jacob's Rest** on the 2252-12-30 in rd_res_houghton5_english.txt whereas last mails in the mission "Timor Station" date to 2252-12-24, which means the Station has been destroyed in between these 2 dates.
 
 # Timebugs
-* **Jacob's Rest**: The last mail-date from "Rydberg Reactor" dates to 2252-12-25 whereas as mail 'nukeangermail' in "Timor Station" dates to 2252-12-24 - which can be assumed to have been sent at the date of the gameplay-happening according to the reference of behaviour.  
+* **Jacob's Rest**: The last mail-date from "Rydberg Reactor" dates to 2252-12-25 (minemails1_english.txt and minemails2_english.txt), whereas as mail 'nukeangermail' in "Timor Station" dates to 2252-12-24 - which can be assumed to have been sent at the date of the gameplay-happening according to the reference of behaviour.  
 * **Swarmopedia**: All articles are written in the year "43" or "53". If that's the case then all entries are very old, from 2243 or 2253, or have been written in between the campaigns happening.
 
 # The right century
