@@ -280,7 +280,7 @@ Overall timespan: ~10 years
 
 
 # Cross-references between storylines
-* **Research 7**: Mentions the destruction of Timor Station from **Jacob's Rest** on the 2252-12-30 in `rd_res_houghton5` whereas last mails in the mission "Timor Station" date to 2252-12-24, which means the Station has been destroyed in between these 2 dates.
+* **Research 7**: Mentions the destruction of Timor Station from **Jacob's Rest** on the 2252-12-30 in rd_res_houghton5_english.txt whereas last mails in the mission "Timor Station" date to 2252-12-24, which means the Station has been destroyed in between these 2 dates.
 
 # Timebugs
 * **Jacob's Rest**: The last mail-date from "Rydberg Reactor" dates to 2252-12-25 whereas as mail 'nukeangermail' in "Timor Station" dates to 2252-12-24 - which can be assumed to have been sent at the date of the gameplay-happening according to the reference of behaviour.  
@@ -289,4 +289,4 @@ Overall timespan: ~10 years
 # The right century
 Through the fact that the game uses a 2 digit formatting for its dates years, it isn't clear in which century the lore is.
 * **21st century**: The workshop campaign [Accident 32](https://steamcommunity.com/sharedfiles/filedetails/?id=2814753147) has an description text using the year 2032. This add-on has been made official later on. The descriptive text didn't make it into the games files.
-* **23rd century**: expansionnews_english.txt contains lore about the Interstellar Expansion Act of 2202, which celebrates its 50th Anniversary. Althought this newsfile exists in the games files (since it was released with the original Alien Swarm in 2010), it's never used in the game. But the headline of that article has been integrated into the new main menus newsticker (rd_ticker_headline_expansionnews in reactivedrop_english.txt).
+* **23rd century**: expansionnews_english.txt contains lore about the Interstellar Expansion Act of 2202, which celebrates its 50th Anniversary. Althought this newsfile exists in the games files (since it was released with the original Alien Swarm in 2010), it's never used in the game. But the headline of that article has been integrated into the new main menus newsticker (`rd_ticker_headline_expansionnews` in reactivedrop_english.txt).
