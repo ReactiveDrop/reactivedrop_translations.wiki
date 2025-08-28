@@ -92,6 +92,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Laser Tripmines            | Haftmine              |
 | Offhand item               | Zusatzausrüstung      |
 | Personal Heal Kit / Medkit | Erste-Hilfe-Spritze   |
+| Power Fist                 | Kraftfaust            |
 | Stun grenade               | Elektroschock-Granate |
 | Tesla Trap                 | Teslaspule            |
 
