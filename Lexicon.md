@@ -112,6 +112,7 @@ Please don't hesitate to add some more if you find similar words :)
 | --------------------- | ---------------------- |
 | Ammo Satchel          | Munitionslager         |
 | Ammo stash            | Munitionskiste         |
+| Assault Rifle         | Sturmgewehr            |
 | Autogun               | Autogun                |
 | Cannon Sentry         | Granaten-Wächter       |
 | Combat Rifle          | Kampfgewehr            |
