@@ -93,6 +93,7 @@ Please don't hesitate to add some more if you find similar words :)
 | Offhand item               | Zusatzausrüstung      |
 | Personal Heal Kit / Medkit | Erste-Hilfe-Spritze   |
 | Power Fist                 | Kraftfaust            |
+| Smart Bomb                 | Lenkbombe             |
 | Stun grenade               | Elektroschock-Granate |
 | Tesla Trap                 | Teslaspule            |
 
