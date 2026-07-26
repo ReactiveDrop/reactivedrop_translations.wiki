@@ -29,7 +29,7 @@ You'll do that through a pull request (abbreviated 'PR') which will - if it's fi
 As long as your PR isn't merged by an admin you can still make commits and they will be automatically included in your current open PR, which means you do not have to close a PR just because there is something missing.
 ![how to create a pull request](https://i.imgur.com/d6S5QY5.png)
 
-## Continous integration
+## Continuous integration
 CI are automatically executed checks on your freshly added stuff to ensure least mistakes possible.
 
 ### When ci-checks fail
